@@ -981,6 +981,22 @@ code.inline-code {
   color: var(--signal-ok);
 }
 
+.part-jump-pill.is-part2:hover {
+  border-color: var(--signal-ok);
+  color: var(--signal-ok);
+}
+
+.part-jump-pill.is-part3 {
+  background: var(--signal-step-soft);
+  border-color: #ECC38E;
+  color: #9A4E08;
+}
+
+.part-jump-pill.is-part3:hover {
+  border-color: var(--signal-step);
+  color: #7C3D05;
+}
+
 .part-jump-meta {
   font-size: 0.78rem;
   font-weight: 700;
@@ -1004,9 +1020,41 @@ code.inline-code {
   grid-template-columns: repeat(3, 1fr);
 }
 
+/* Part 3 Intro Sheet & 7-Chapter Grid */
+.intro-sheet.is-part3 {
+  border-top: 4px solid var(--signal-step);
+  margin-top: 44px;
+  scroll-margin-top: 24px;
+}
+
+.part-kicker.is-part3 {
+  background: var(--signal-step-soft);
+  color: #9A4E08;
+  border-color: #ECC38E;
+}
+
+.roadmap-flow.is-seven {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.status-pill-planned {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  background: var(--signal-step-soft);
+  color: #9A4E08;
+  border: 1px solid #ECC38E;
+  vertical-align: middle;
+}
+
 /* Responsive */
 @media (max-width: 1040px) {
-  .roadmap-flow {
+  .roadmap-flow,
+  .roadmap-flow.is-seven {
     grid-template-columns: repeat(3, 1fr);
   }
   .overview-grid {
