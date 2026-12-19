@@ -1478,6 +1478,42 @@
             이 메뉴는 관리자이거나, 4장 계정 관리에서 <strong>[온라인 설문]</strong> 권한 스위치가 <strong>허용됨(ON)</strong>으로 켜진 직원에게만 보입니다. 설문 담당 직원이라면 관리자에게 권한 스위치를 켜 달라고 요청하세요.
           </div>
 
+          <h3>11-0. 처음 한 번만 — 우리 기관 설문 사이트 만들기 (GitHub + Vercel)</h3>
+          <p>온라인 설문은 의뢰대장 안에 들어 있는 기능이 아니라, <strong>기관마다 자기 설문 사이트를 따로 만들어 인터넷에 올려야</strong> 주민이 스마트폰으로 접속할 수 있습니다. 처음 한 번만 아래 순서로 준비하면 되고, 그다음부터는 11-1부터의 캠페인 만들기로 바로 사용하면 됩니다. 컴퓨터가 낯설면 이 단계는 기관 전산 담당자나 설치를 도와주는 분과 함께 진행하세요.</p>
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">기관용 GitHub 계정 만들기</strong>
+                <p>브라우저에서 <code class="inline-code">github.com</code>에 접속해 기관 공용 이메일로 계정을 만듭니다. 개인 이메일이 아니라 기관 공용 메일을 써야 담당자가 바뀌어도 계정을 넘겨줄 수 있습니다. 아이디와 비밀번호는 기관 비밀번호 관리 대장에 적어 두세요.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">설문 저장소(Track A)를 우리 계정으로 가져오기</strong>
+                <p>안내받은 설문 저장소 주소로 들어가 오른쪽 위 <strong>[Fork]</strong> 버튼을 눌러 우리 기관 계정 아래에 복사본을 만듭니다. 이 복사본이 우리 기관 설문 사이트의 원본이 됩니다. 원본 저장소는 건드리지 마세요.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">3</span>
+              <div class="step-body">
+                <strong class="step-heading">Vercel 가입하고 저장소 올려 배포하기</strong>
+                <p>브라우저에서 <code class="inline-code">vercel.com</code>에 접속해 방금 만든 GitHub 계정으로 가입합니다. <strong>[Add New → Project]</strong>를 눌러 2단계에서 가져온 설문 저장소를 고르고 <strong>[Deploy]</strong>를 누르면 몇 분 뒤 우리 기관 설문 사이트 주소가 만들어집니다. 이 주소가 주민에게 안내할 설문 링크의 바탕 주소입니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">4</span>
+              <div class="step-body">
+                <strong class="step-heading">의뢰대장과 연결 확인하기</strong>
+                <p>배포가 끝나면 설문 사이트 주소로 직접 접속해 설문 화면이 열리는지 확인합니다. 응답이 의뢰대장 온라인 설문관리로 들어오는 연결 설정은 설치 안내를 따라 마치고, 테스트 응답을 한 건 넣어 11-2의 목록에 뜨는지까지 확인하면 준비가 끝난 것입니다.</p>
+              </div>
+            </li>
+          </ol>
+          <div class="caution-box">
+            <strong>주의 — 계정과 주소는 기관 자산입니다.</strong> GitHub·Vercel 계정 정보와 설문 사이트 주소는 기관 문서로 남겨 두세요. 담당자 개인 계정으로 만들면 그분이 자리를 옮길 때 설문 사이트를 손댈 수 없게 됩니다.
+          </div>
+
           <h3>11-1. 학교·사업장·행사별 설문 캠페인과 전용 링크(QR) 만들기</h3>
 
           <figure class="media-frame">
