@@ -785,13 +785,6 @@ a:hover {
 }
 
 .verify-content strong { color: var(--signal-ok); font-weight: 800; }
-.verify-content > strong:first-child {
-  display: block;
-  color: var(--signal-ok);
-  font-size: 0.93rem;
-  font-weight: 800;
-  margin-bottom: 4px;
-}
 
 .verify-content p {
   margin: 0;
@@ -832,12 +825,6 @@ a:hover {
 }
 
 .caution-box strong { color: var(--signal-warn); font-weight: 800; }
-.caution-box > strong:first-child {
-  display: block;
-  color: var(--signal-warn);
-  font-weight: 800;
-  margin-bottom: 3px;
-}
 
 .note-box {
   margin: 16px 0;
@@ -850,12 +837,6 @@ a:hover {
 }
 
 .note-box strong { color: var(--accent-clinical); font-weight: 800; }
-.note-box > strong:first-child {
-  display: block;
-  color: var(--accent-clinical);
-  font-weight: 800;
-  margin-bottom: 3px;
-}
 
 /* Comparison / Troubleshooting Table */
 .manual-table-wrap {
