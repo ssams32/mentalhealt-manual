@@ -122,7 +122,7 @@
             </a>
           </li>
           <li>
-            <a class="toc-link" href="#ch11" data-toc-target="ch11" data-toc-keywords="온라인 설문관리 캠페인 QR 링크 척도 PHQ-9 GAD-7 고위험 배정 동기화">
+            <a class="toc-link" href="#ch11" data-toc-target="ch11" data-toc-keywords="온라인 설문관리 캠페인 QR 링크 척도 PHQ-9 GAD-7 고위험 배정 동기화 GitHub Vercel 환경변수 배포">
               <span class="toc-num" data-toc-badge="ch11">11</span>
               <span>온라인 설문관리·캠페인 QR</span>
             </a>
@@ -1479,39 +1479,202 @@
           </div>
 
           <h3>11-0. 처음 한 번만 — 우리 기관 설문 사이트 만들기 (GitHub + Vercel)</h3>
-          <p>온라인 설문은 의뢰대장 안에 들어 있는 기능이 아니라, <strong>기관마다 자기 설문 사이트를 따로 만들어 인터넷에 올려야</strong> 주민이 스마트폰으로 접속할 수 있습니다. 처음 한 번만 아래 순서로 준비하면 되고, 그다음부터는 11-1부터의 캠페인 만들기로 바로 사용하면 됩니다. 컴퓨터가 낯설면 이 단계는 기관 전산 담당자나 설치를 도와주는 분과 함께 진행하세요.</p>
+          <p>온라인 설문은 의뢰대장 안에 들어 있는 기능이 아니라, <strong>기관마다 자기 설문 사이트를 따로 만들어 인터넷에 올려야</strong> 주민이 스마트폰으로 접속할 수 있습니다. 처음 한 번만 아래 6단계 순서와 세부 설정표를 따라 준비하면 되고, 그다음부터는 11-1의 캠페인 만들기로 바로 사용하면 됩니다. 저장소 코드 수정과 서버 환경설정 확인이 포함되므로, 컴퓨터가 낯설면 기관 전산 담당자나 설치를 도와주는 분과 함께 진행하세요.</p>
+
           <ol class="step-list">
             <li class="step-item">
               <span class="step-num">1</span>
               <div class="step-body">
                 <strong class="step-heading">기관용 GitHub 계정 만들기</strong>
-                <p>브라우저에서 <code class="inline-code">github.com</code>에 접속해 기관 공용 이메일로 계정을 만듭니다. 개인 이메일이 아니라 기관 공용 메일을 써야 담당자가 바뀌어도 계정을 넘겨줄 수 있습니다. 아이디와 비밀번호는 기관 비밀번호 관리 대장에 적어 두세요.</p>
+                <p>브라우저에서 <code class="inline-code">github.com</code>에 접속해 개인 이메일이 아닌 <strong>기관 공용 이메일</strong>로 계정을 만듭니다. 공용 메일로 가입해야 담당자가 바뀌어도 계정을 그대로 인수인계할 수 있습니다. 아이디와 비밀번호는 기관 비밀번호 관리 대장에 적어 두세요.</p>
               </div>
             </li>
             <li class="step-item">
               <span class="step-num">2</span>
               <div class="step-body">
-                <strong class="step-heading">설문 저장소(Track A)를 우리 계정으로 가져오기</strong>
-                <p>안내받은 설문 저장소 주소로 들어가 오른쪽 위 <strong>[Fork]</strong> 버튼을 눌러 우리 기관 계정 아래에 복사본을 만듭니다. 이 복사본이 우리 기관 설문 사이트의 원본이 됩니다. 원본 저장소는 건드리지 마세요.</p>
+                <strong class="step-heading">설문 저장소(Track A)를 Fork로 가져오고 우리 기관 정보로 고치기</strong>
+                <p>안내받은 설문 저장소 주소로 들어가 오른쪽 위 <strong>[Fork]</strong> 버튼을 눌러 우리 기관 계정 아래에 복사본을 만듭니다(원본 저장소는 건드리지 마세요). 복사본 안에는 예시 기관의 이름·대표번호·주소·읍면동·동의 문구가 코드 파일에 적혀 있으므로, 아래 <strong>① 기관별 수정 파일 표</strong>를 보고 우리 기관 정보로 바꿉니다.</p>
               </div>
             </li>
             <li class="step-item">
               <span class="step-num">3</span>
               <div class="step-body">
-                <strong class="step-heading">Vercel 가입하고 저장소 올려 배포하기</strong>
-                <p>브라우저에서 <code class="inline-code">vercel.com</code>에 접속해 방금 만든 GitHub 계정으로 가입합니다. <strong>[Add New → Project]</strong>를 눌러 2단계에서 가져온 설문 저장소를 고르고 <strong>[Deploy]</strong>를 누르면 몇 분 뒤 우리 기관 설문 사이트 주소가 만들어집니다. 이 주소가 주민에게 안내할 설문 링크의 바탕 주소입니다.</p>
+                <strong class="step-heading">Vercel 가입 후 저장소를 불러와 첫 배포하기</strong>
+                <p>브라우저에서 <code class="inline-code">vercel.com</code>에 접속해 방금 만든 GitHub 계정으로 가입합니다. <strong>[Add New… → Project]</strong>를 눌러 2단계에서 가져온 우리 기관 설문 저장소를 고르고 <strong>[Deploy]</strong>를 누르면 몇 분 뒤 우리 기관 설문 사이트 주소(<code class="inline-code">https://….vercel.app</code>)가 만들어집니다. 이 주소가 주민에게 배포할 설문 링크의 바탕 주소가 됩니다.</p>
               </div>
             </li>
             <li class="step-item">
               <span class="step-num">4</span>
               <div class="step-body">
-                <strong class="step-heading">의뢰대장과 연결 확인하기</strong>
-                <p>배포가 끝나면 설문 사이트 주소로 직접 접속해 설문 화면이 열리는지 확인합니다. 응답이 의뢰대장 온라인 설문관리로 들어오는 연결 설정은 설치 안내를 따라 마치고, 테스트 응답을 한 건 넣어 11-2의 목록에 뜨는지까지 확인하면 준비가 끝난 것입니다.</p>
+                <strong class="step-heading">Vercel 저장소(KV/Upstash) 연결 · 환경변수 입력 후 재배포(Redeploy)하기</strong>
+                <p>생성된 Vercel 프로젝트 상단 <strong>[Storage]</strong> 탭(또는 Marketplace의 Upstash Redis)에서 암호문 임시 보관용 KV(Redis) 저장소를 만들어 이 프로젝트에 <strong>[Connect]</strong>(연결)합니다. 이어서 <strong>[Settings → Environment Variables]</strong>에서 아래 <strong>② Vercel 환경변수 설정표</strong>의 항목을 확인·추가한 뒤, 반드시 상단 <strong>[Deployments]</strong> 탭 최신 배포의 <strong>[⋯ → Redeploy]</strong>를 눌러 재배포합니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">5</span>
+              <div class="step-body">
+                <strong class="step-heading">의뢰대장 관리자 화면에서 설문 배포 주소와 연결 상태 점검하기</strong>
+                <p>의뢰대장 왼쪽 아래 <strong>[관리자 페이지] → [기관 설정]</strong> 탭 맨 아래의 <strong>온라인 설문 배포 주소 (Track A)</strong> 칸에 우리 기관 설문 사이트 주소를 넣고 <strong>[기관 설정 저장]</strong> 후 새로고침(<kbd>F5</kbd>)합니다. 바로 아래 <strong>온라인 설문 연결 상태</strong> 상자의 ①·②·③번 배지와, <strong>[계정 관리]</strong> 탭의 담당 직원 <strong>[온라인 설문]</strong> 권한 스위치(<strong>허용됨 ON</strong>)까지 함께 확인합니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">6</span>
+              <div class="step-body">
+                <strong class="step-heading">설문 주소 접속 → 테스트 응답 1건 제출 → 의뢰대장 목록 유입 확인하기</strong>
+                <p>스마트폰이나 브라우저에서 설문 사이트 주소를 열어 우리 기관 안내가 맞게 뜨는지 확인하고 테스트 응답 1건을 끝까지 제출합니다. 그다음 의뢰대장 왼쪽 메뉴 <strong>[온라인 설문관리]</strong>에서 오른쪽 위 초록색 <strong>[지금 동기화]</strong>를 눌러 11-2 목록에 테스트 응답과 채점 점수가 정상으로 들어오면 모든 준비가 끝난 것입니다(확인 후 테스트 건은 상세 화면의 <strong>[설문 결과 삭제]</strong>로 정리하세요).</p>
               </div>
             </li>
           </ol>
+
+          <h4 style="margin:24px 0 8px;font-size:1rem;font-weight:800;color:var(--ink-primary);">① Fork 후 우리 기관 정보로 바꿔야 하는 위치 (2단계 세부 — 저장소 코드 파일)</h4>
+          <p style="font-size:0.9rem;color:var(--ink-secondary);margin-bottom:10px;">설문 화면에 보이는 기관명·대표번호·동의 문구는 관리자 웹 화면이 아니라 <strong>Fork한 설문 저장소(Track A)의 코드 파일 안</strong>에 들어 있습니다. 주민에게 링크를 열기 전에 아래 파일의 예시 기관 정보를 우리 센터 정보로 바꾸어야 합니다.</p>
+          <div class="manual-table-wrap">
+            <table class="manual-table">
+              <thead>
+                <tr>
+                  <th style="width:29%;">저장소 파일 경로</th>
+                  <th style="width:45%;">기관별로 바꿔야 하는 항목</th>
+                  <th style="width:26%;">수정 시 확인할 점</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code class="inline-code">index.html</code></td>
+                  <td>브라우저 탭과 메신저 링크 공유 시 표시되는 사이트 제목(<code class="inline-code">&lt;title&gt;</code>) 안의 <strong>기관명</strong></td>
+                  <td>우리 센터 정식 명칭으로 교체</td>
+                </tr>
+                <tr>
+                  <td><code class="inline-code">src/utils/consentModel.js</code></td>
+                  <td>법정 분리 동의 설정(<code class="inline-code">INSTITUTIONAL_CONSENT_CONFIG</code>)의 <strong>기관명</strong>(<code class="inline-code">institutionName</code>), <strong>개인정보·민감정보 수집 목적</strong>(지역 주민 표기), <strong>보유·파기 기간 문구</strong></td>
+                  <td>기관 개인정보 처리방침 및 내부 검수 문구와 일치시킬 것</td>
+                </tr>
+                <tr>
+                  <td><code class="inline-code">src/App.jsx</code></td>
+                  <td>상단 머리글·첫 안내 화면·하단 바닥글의 <strong>기관명·주소·대표전화번호</strong>(<code class="inline-code">tel:</code> 전화걸기 링크 포함), 기본정보 화면의 <strong>관내 읍·면·동 선택 목록</strong>(<code class="inline-code">icheonRegions</code>), 동의 상세 안내문</td>
+                  <td>우리 시·군·구 행정동 목록과 실제 대표번호로 교체</td>
+                </tr>
+                <tr>
+                  <td><code class="inline-code">src/components/ConsultationModal.jsx</code></td>
+                  <td>상담 신청 창의 <strong>기관명</strong>, 직통 연결 배너의 <strong>센터 대표 전화번호</strong>(<code class="inline-code">tel:</code> 링크 포함), <strong>평일 운영 시간</strong>, <strong>센터 위치(도로명 주소·층수)</strong></td>
+                  <td>화면 표시 번호와 <code class="inline-code">tel:</code> 링크 번호를 모두 변경</td>
+                </tr>
+                <tr>
+                  <td><code class="inline-code">src/data/questions.js</code><br /><code class="inline-code">src/utils/submissionStateMachine.js</code><br /><code class="inline-code">src/utils/payloadAllowlist.js</code></td>
+                  <td>검사 결과 상담 권고문·접수 완료/통신 지연 안내문 속 <strong>기관명·직통 전화번호</strong>, 거주 지역 미선택 시 기본 지역명(<code class="inline-code">region</code>)</td>
+                  <td>예시 기관명·전화번호가 남지 않도록 함께 교체</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="note-box">
+            <strong>도움 안내 — 코드 수정이 필요하므로 익숙하지 않으면 도움을 요청하세요</strong>
+            위 파일들은 따옴표나 괄호가 하나만 어긋나도 사이트 빌드가 멈출 수 있습니다. 직접 코드를 다루기 어렵다면 <strong>기관 정식 명칭, 대표 전화번호, 도로명 주소, 운영 시간, 관내 읍·면·동 목록, 개인정보 보유·파기 기간 문구</strong>를 정리해 기관 전산 담당자나 설치 지원 담당자에게 수정을 요청하세요. 수정본이 우리 기관 GitHub 저장소(<code class="inline-code">main</code> 브랜치)에 저장되면 연결된 Vercel이 새 화면을 자동으로 다시 배포합니다.
+          </div>
+
+          <h4 style="margin:24px 0 8px;font-size:1rem;font-weight:800;color:var(--ink-primary);">② Vercel 환경변수 설정표 (4단계 세부 — Track A 코드 기준)</h4>
+          <p style="font-size:0.9rem;color:var(--ink-secondary);margin-bottom:10px;">Vercel 프로젝트의 <strong>Settings &gt; Environment Variables</strong> 화면에 등록하는 항목입니다. 보안상 실제 설정 값은 문서에 적지 않으며, 값을 준비하는 방식(<strong>자동으로 채워진다 / 직접 만든다 / 안내받은 값을 넣는다</strong>)에 따라 입력합니다.</p>
+          <div class="manual-table-wrap">
+            <table class="manual-table">
+              <thead>
+                <tr>
+                  <th style="width:28%;">환경변수 이름 (필수 여부)</th>
+                  <th style="width:39%;">역할 및 어디서 값을 얻는지</th>
+                  <th style="width:19%;">Vercel 넣는 위치</th>
+                  <th style="width:14%;">넣은 뒤 재배포</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code class="inline-code">KV_REST_API_URL</code><br /><strong>[필수]</strong></td>
+                  <td><strong>자동으로 채워진다</strong> — 암호화된 설문 응답을 임시 보관할 원격 저장소 접속 주소입니다. Vercel 프로젝트 <strong>Storage</strong> 탭에서 KV(Upstash Redis) 저장소를 만들어 연결(Connect)하면 자동 생성·등록됩니다. <em>(외부 Upstash를 따로 연결할 때만 안내받은 값을 넣습니다.)</em></td>
+                  <td><strong>Settings &gt; Environment Variables</strong><br /><em>(Storage 연결 시 자동 추가)</em></td>
+                  <td><strong>필요</strong><br />(Redeploy)</td>
+                </tr>
+                <tr>
+                  <td><code class="inline-code">KV_REST_API_TOKEN</code><br /><strong>[필수]</strong></td>
+                  <td><strong>자동으로 채워진다</strong> — 위 원격 저장소에 접근하는 인증 토큰입니다. <strong>Storage</strong> 탭에서 저장소를 프로젝트에 연결하면 위 주소와 함께 자동 생성·등록됩니다. <em>(수동 입력 시 따옴표나 접두어 없이 안내받은 값을 넣습니다.)</em></td>
+                  <td><strong>Settings &gt; Environment Variables</strong><br /><em>(Storage 연결 시 자동 추가)</em></td>
+                  <td><strong>필요</strong><br />(Redeploy)</td>
+                </tr>
+                <tr>
+                  <td><code class="inline-code">TRACK_B_SERVICE_SECRET</code><br /><strong>[필수]</strong></td>
+                  <td><strong>직접 만든다</strong> — 우리 기관 의뢰대장 서버가 설문 응답을 가져갈 때 확인하는 서버 간 전용 비밀번호입니다. 추측하기 어려운 긴 무작위 문자열을 우리 기관이 새로 직접 만들어 넣고, 의뢰대장 서버 설정(<code class="inline-code">docker-compose</code>)의 같은 이름 항목에도 똑같이 맞춥니다.</td>
+                  <td><strong>Settings &gt; Environment Variables</strong></td>
+                  <td><strong>필요</strong><br />(Redeploy)</td>
+                </tr>
+                <tr>
+                  <td><code class="inline-code">COUNSELING_SUBMISSION_ENABLED</code><br /><strong>[필수]</strong></td>
+                  <td><strong>안내받은 값을 넣는다</strong> — 설문 서버의 암호문 접수를 여는 허용 스위치입니다. 비워 두면 기본 꺼짐 상태가 되어 응답 제출과 의뢰대장 동기화가 모두 대기 상태가 되므로, 설치 안내에 지정된 켜짐 표시를 넣습니다.</td>
+                  <td><strong>Settings &gt; Environment Variables</strong></td>
+                  <td><strong>필요</strong><br />(Redeploy)</td>
+                </tr>
+                <tr>
+                  <td><code class="inline-code">CIPHERTEXT_STORE_DRIVER</code><br /><strong>[선택 · 권장]</strong></td>
+                  <td><strong>안내받은 값을 넣는다</strong> — 암호문 보관 방식을 원격 KV 저장소로 명시 고정하는 항목입니다. 위 <code class="inline-code">KV_REST_API_URL</code>·<code class="inline-code">KV_REST_API_TOKEN</code>이 있으면 자동 인식되지만, 저장소 설정 형식 진단 통과를 위해 설치 안내에 적힌 원격 드라이버 이름을 함께 넣는 것을 권장합니다.</td>
+                  <td><strong>Settings &gt; Environment Variables</strong></td>
+                  <td><strong>필요</strong><br />(Redeploy)</td>
+                </tr>
+                <tr>
+                  <td><code class="inline-code">VITE_PUBLIC_ENCRYPTION_KEY</code><br /><strong>[선택 · 기관 고유 열쇠 사용 시 필수]</strong></td>
+                  <td><strong>직접 만든다 / 안내받은 값을 넣는다</strong> — 주민 브라우저에서 응답을 암호화하는 기관 <strong>공개키</strong>입니다. 코드에 기본 예시 키가 있으나, 실제 운영 시에는 의뢰대장 서버에 보관할 개인키(<code class="inline-code">SURVEY_PRIVATE_KEY_PATH</code>)와 한 쌍으로 직접 만들거나 설치 담당자에게 안내받은 <strong>공개키만</strong> 넣습니다. <em>(개인키는 절대 Vercel에 넣지 마세요.)</em></td>
+                  <td><strong>Settings &gt; Environment Variables</strong></td>
+                  <td><strong>반드시 필요</strong><br /><em>(화면 재빌드)</em></td>
+                </tr>
+                <tr>
+                  <td><code class="inline-code">VITE_COUNSELING_SUBMISSION_ENABLED</code><br /><strong>[선택]</strong></td>
+                  <td><strong>안내받은 값을 넣는다</strong> — 평소에는 추가하지 않아도 화면의 상담 신청 기능이 기본 켜짐으로 동작합니다. 점검 등으로 설문 화면에서 상담 신청 버튼 자체를 닫아 둘 때만 안내받은 비활성 표시를 넣습니다.</td>
+                  <td><strong>Settings &gt; Environment Variables</strong></td>
+                  <td><strong>반드시 필요</strong><br /><em>(화면 재빌드)</em></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="font-size:0.84rem;color:var(--ink-muted);margin-top:-10px;margin-bottom:18px;">※ Vercel이 자동으로 부여하는 실행 환경 변수(<code class="inline-code">VERCEL_ENV</code> 등)나 개발용 로컬 폴더 변수(<code class="inline-code">CIPHERTEXT_DIR</code>, <code class="inline-code">STORAGE_DATA_DIR</code> — 운영 환경에서는 보안상 사용 차단됨)는 별도로 넣지 않습니다.</p>
+
+          <h4 style="margin:24px 0 8px;font-size:1rem;font-weight:800;color:var(--ink-primary);">③ 의뢰대장 쪽 연결 설정 위치와 안 될 때 점검 목록 (5·6단계 세부)</h4>
+          <p style="font-size:0.9rem;color:var(--ink-secondary);margin-bottom:10px;">
+            의뢰대장에서는 두 화면만 기억하면 됩니다. ① 초기 연결 확인은 관리자 계정으로 왼쪽 메뉴 맨 아래 <strong>[관리자 페이지] → [기관 설정]</strong> 탭 아래쪽의 <strong>온라인 설문 배포 주소 (Track A)</strong> 입력칸과 바로 밑 <strong>온라인 설문 연결 상태</strong> 상자(<strong>① 설문 배포 주소 · ② 응답 수신 설정 · ③ 자동 가져오기</strong>)에서 확인합니다. ② 평상시 동기화 상태 확인과 수동 수신은 왼쪽 메뉴 <strong>[온라인 설문관리]</strong> 상단의 <strong>자동 동기화: 활성/비활성</strong> 배지와 오른쪽 위 초록색 <strong>[지금 동기화]</strong> 버튼에서 처리합니다.
+          </p>
+          <div class="manual-table-wrap">
+            <table class="manual-table">
+              <thead>
+                <tr>
+                  <th style="width:36%;">이런 증상이 보일 때</th>
+                  <th>점검할 곳과 해결 방법</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>설문 제출 시 "일시 중단 / 비활성화" 안내가 뜨거나 상담 신청이 막혀 있음</strong></td>
+                  <td>Vercel <strong>Settings &gt; Environment Variables</strong>에 <code class="inline-code">COUNSELING_SUBMISSION_ENABLED</code> 또는 <code class="inline-code">KV_REST_API_URL</code>·<code class="inline-code">KV_REST_API_TOKEN</code>(Storage 연결)이 빠졌거나, <strong>환경변수를 넣은 뒤 Deployments 탭에서 [Redeploy](재배포)를 하지 않은 경우</strong>입니다. 설문 주소 뒤에 <code class="inline-code">/api/v1/capabilities</code>를 붙여 열어 준비 상태를 확인하고 재배포하세요.</td>
+                </tr>
+                <tr>
+                  <td><strong>캠페인 관리에서 [링크 복사]를 누르면 "설문 배포 주소를 먼저 입력해 주세요" 오류가 뜸</strong></td>
+                  <td>의뢰대장 <strong>[관리자 페이지] → [기관 설정]</strong> 탭 아래쪽 <strong>온라인 설문 배포 주소 (Track A)</strong> 칸이 비어 있거나, 주소를 적은 뒤 오른쪽 아래 <strong>[기관 설정 저장]</strong>과 브라우저 새로고침(<kbd>F5</kbd>)을 누르지 않은 상태입니다.</td>
+                </tr>
+                <tr>
+                  <td><strong>[지금 동기화]를 눌러도 테스트 응답이 안 들어오거나 연결 오류가 남</strong></td>
+                  <td><strong>[관리자 페이지] → [기관 설정]</strong>의 <strong>온라인 설문 연결 상태 → ② 응답 수신 설정</strong> 배지를 확인하세요. 배지가 <strong>테스트 모드</strong> 또는 <strong>설정 필요</strong>라면 의뢰대장이 설치된 본부 PC·NAS 서버의 <code class="inline-code">docker-compose</code> 설정에서 운영 모드(<code class="inline-code">SURVEY_TRACK_A_MODE</code>), 설문 서버 주소(<code class="inline-code">TRACK_A_BASE_URL</code>), 서버 간 비밀번호(<code class="inline-code">TRACK_B_SERVICE_SECRET</code> — Vercel과 동일해야 함), 개인키 경로(<code class="inline-code">SURVEY_PRIVATE_KEY_PATH</code>), 수신기 이름(<code class="inline-code">TRACK_B_WORKER_ID</code>)을 맞춰 적용해야 합니다.</td>
+                </tr>
+                <tr>
+                  <td><strong>동기화 건수는 잡히는데 "오류/격리"로 빠지고 응답 내용을 열 수 없음</strong></td>
+                  <td>Vercel의 기관 공개키(<code class="inline-code">VITE_PUBLIC_ENCRYPTION_KEY</code>)와 의뢰대장 서버의 개인키 파일(<code class="inline-code">SURVEY_PRIVATE_KEY_PATH</code>)이 서로 짝이 맞지 않거나, 공개키를 넣은 뒤 Vercel에서 <strong>[Redeploy]</strong>를 하지 않아 예전 화면 키로 암호화된 경우입니다.</td>
+                </tr>
+                <tr>
+                  <td><strong>왼쪽 메뉴에 [온라인 설문관리]가 안 보이거나 담당자 배정 목록에 직원이 안 뜸</strong></td>
+                  <td><strong>[관리자 페이지] → [계정 관리]</strong> 탭의 직원 목록에서 해당 직원의 <strong>[온라인 설문]</strong> 권한 스위치가 꺼져 있습니다. 버튼을 눌러 <strong>허용됨 (ON)</strong>으로 켜 주세요.</td>
+                </tr>
+                <tr>
+                  <td><strong>코드에서 기관명·전화번호를 고쳤는데 설문 화면에 옛날 이름이 그대로 나옴</strong></td>
+                  <td>원본이 아닌 <strong>우리 기관이 Fork한 저장소의 <code class="inline-code">main</code> 브랜치</strong>에 수정 내용이 저장되었는지 확인하고, Vercel <strong>Deployments</strong> 탭에서 최신 배포가 완료(Ready)된 뒤 스마트폰 브라우저를 새로고침하세요.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
           <div class="caution-box">
-            <strong>주의 — 계정과 주소는 기관 자산입니다.</strong> GitHub·Vercel 계정 정보와 설문 사이트 주소는 기관 문서로 남겨 두세요. 담당자 개인 계정으로 만들면 그분이 자리를 옮길 때 설문 사이트를 손댈 수 없게 됩니다.
+            <strong>응답은 어떻게 암호화되고, 어디서 풀리나요?</strong> 주민이 설문을 제출하면 응답 내용은 그 자리에서 암호문으로 바뀌어 설문 사이트 저장소에는 암호문만 임시로 남습니다. 설문 사이트를 열어 봐도 원문은 보이지 않습니다. 의뢰대장이 응답을 가져올 때 기관 열쇠(개인키)로 복호화해서, 권한 있는 담당자 화면에만 원문이 보입니다. 그래서 열쇠 파일이 없거나 틀리면 암호화된 응답을 읽을 수 없으니, 열쇠 보관과 백업이 중요합니다.<br />
+            <strong>주의 — 계정과 주소·열쇠 파일은 기관 자산입니다.</strong> GitHub·Vercel 계정 정보, 설문 사이트 주소, 그리고 의뢰대장 서버에 보관하는 설문 복호화용 개인키 파일은 반드시 기관 공식 문서와 보안 저장소에 남겨 두세요. 담당자 개인 계정으로 만들거나 열쇠 파일을 분실하면 인사이동 시 설문 사이트를 손댈 수 없거나 암호화된 응답을 복호화할 수 없게 됩니다.
           </div>
 
           <h3>11-1. 학교·사업장·행사별 설문 캠페인과 전용 링크(QR) 만들기</h3>
