@@ -784,7 +784,8 @@ a:hover {
   gap: 16px;
 }
 
-.verify-content strong {
+.verify-content strong { color: var(--signal-ok); font-weight: 800; }
+.verify-content > strong:first-child {
   display: block;
   color: var(--signal-ok);
   font-size: 0.93rem;
@@ -830,7 +831,8 @@ a:hover {
   color: #7C2D12;
 }
 
-.caution-box strong {
+.caution-box strong { color: var(--signal-warn); font-weight: 800; }
+.caution-box > strong:first-child {
   display: block;
   color: var(--signal-warn);
   font-weight: 800;
@@ -847,7 +849,8 @@ a:hover {
   color: #0C4A6E;
 }
 
-.note-box strong {
+.note-box strong { color: var(--accent-clinical); font-weight: 800; }
+.note-box > strong:first-child {
   display: block;
   color: var(--accent-clinical);
   font-weight: 800;
