@@ -1,0 +1,2138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>의뢰관리 시스템 사용 매뉴얼 — 1부 시작 안내 · 2부 직원용 실무</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- 모바일 상단 바 -->
+  <header class="mobile-topbar">
+    <div style="display:flex;align-items:center;gap:8px;">
+      <span class="brand-badge" style="width:28px;height:28px;font-size:0.78rem;">매뉴얼</span>
+      <strong style="font-size:0.94rem;">의뢰관리 시스템 안내서</strong>
+    </div>
+    <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="tocSidebar">
+      목차 열기
+    </button>
+  </header>
+
+  <div class="manual-shell">
+    <!-- 왼쪽 고정 전체 목차 -->
+    <aside class="toc-sidebar" id="tocSidebar" aria-label="전체 매뉴얼 목차">
+      <div class="brand-box">
+        <div class="brand-mark">
+          <span class="brand-badge">의뢰</span>
+          <span class="brand-title">의뢰관리 시스템<br />도입·실무 웹 매뉴얼</span>
+        </div>
+        <p class="brand-sub">컴퓨터가 낯선 실무자도 위에서 아래로 따라 하면 초기 세팅(1부)부터 매일 쓰는 실무 화면(2부)까지 막힘없이 익힐 수 있습니다.</p>
+        <p class="brand-sub" style="margin-top:8px;font-weight:600;">기준 버전 v3.4.10 · 최종 수정일 2026-12-19</p>
+      </div>
+
+      <div class="toc-search-wrap">
+        <input type="search" id="tocSearchInput" class="toc-search-input" placeholder="장·기능 찾기 (예: 부재, 노트, QR, 품의)" aria-label="목차 빠른 찾기" />
+      </div>
+
+      <div class="progress-strip" aria-live="polite">
+        <div class="progress-row">
+          <span>1·2부 따라 하기 진도</span>
+          <span id="progressCountText">0 / 15 완료</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressBarFill"></div>
+        </div>
+      </div>
+
+      <!-- 1부 시작 안내 (1차 본문 완성) -->
+      <nav class="toc-group" aria-label="1부 시작 안내 목차">
+        <div class="toc-part-header">
+          <span>1부 · 시작 안내</span>
+          <span class="toc-part-tag is-live">본문 수록</span>
+        </div>
+        <ul class="toc-list">
+          <li>
+            <a class="toc-link is-active" href="#ch1" data-toc-target="ch1">
+              <span class="toc-num" data-toc-badge="ch1">1</span>
+              <span>설치하기 (PC / NAS)</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="#ch2" data-toc-target="ch2">
+              <span class="toc-num" data-toc-badge="ch2">2</span>
+              <span>초기 설정과 첫 로그인</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="#ch3" data-toc-target="ch3">
+              <span class="toc-num" data-toc-badge="ch3">3</span>
+              <span>기관 설정 점검하기</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="#ch4" data-toc-target="ch4">
+              <span class="toc-num" data-toc-badge="ch4">4</span>
+              <span>직원 계정 만들어 주기</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="#ch5" data-toc-target="ch5">
+              <span class="toc-num" data-toc-badge="ch5">5</span>
+              <span>담당 사업 체크하기</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="#ch6" data-toc-target="ch6">
+              <span class="toc-num" data-toc-badge="ch6">6</span>
+              <span>첫 의뢰 등록해 보기</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- 2부 직원용 실무 (2차 본문 완성) -->
+      <nav class="toc-group" aria-label="2부 직원용 실무 목차" style="border-top:1px solid var(--border-line);padding-top:12px;">
+        <div class="toc-part-header">
+          <span>2부 · 직원용 실무</span>
+          <span class="toc-part-tag is-live">본문 수록</span>
+        </div>
+        <ul class="toc-list">
+          <li>
+            <a class="toc-link" href="#ch7" data-toc-target="ch7" data-toc-keywords="홈 대시보드 신규 의뢰 수신함 메일 검토함 업무 대기열 알림 종">
+              <span class="toc-num" data-toc-badge="ch7">7</span>
+              <span>홈 대시보드·신규 의뢰 수신함</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="#ch8" data-toc-target="ch8" data-toc-keywords="의뢰 관리 상담 노트 템플릿 첨부파일 공문 미리보기 MHIS 채우기 회신서 엑셀 인쇄 미등록">
+              <span class="toc-num" data-toc-badge="ch8">8</span>
+              <span>의뢰 관리·상담 노트·첨부</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="#ch9" data-toc-target="ch9" data-toc-keywords="자살시도자 엑셀 격자 전체화면 부재자 추적 개인정보 파기 마스킹 증빙 이관 팀즈 공유 링크">
+              <span class="toc-num" data-toc-badge="ch9">9</span>
+              <span>자살시도자 대장·부재자 추적</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="#ch10" data-toc-target="ch10" data-toc-keywords="사례 분석 시스템 상담사별 일반상담 회원 월별 ISP 수립률 풀브리핑 회의 엑셀 업로드">
+              <span class="toc-num" data-toc-badge="ch10">10</span>
+              <span>사례 분석 시스템 (5개 탭)</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="#ch11" data-toc-target="ch11" data-toc-keywords="온라인 설문관리 캠페인 QR 링크 척도 PHQ-9 GAD-7 고위험 배정 동기화">
+              <span class="toc-num" data-toc-badge="ch11">11</span>
+              <span>온라인 설문관리·캠페인 QR</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="#ch12" data-toc-target="ch12" data-toc-keywords="통계 보고서 사례회의 결과보고 실적 보고서 지역별 연령별 인쇄">
+              <span class="toc-num" data-toc-badge="ch12">12</span>
+              <span>통계·사례회의·실적 보고서</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="#ch13" data-toc-target="ch13" data-toc-keywords="예산 관리 예산 현황 수기 입력 품의 내역 결의 미분류 품의 검수 과목 복사">
+              <span class="toc-num" data-toc-badge="ch13">13</span>
+              <span>예산 관리 (현황·내역·검수)</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="#ch14" data-toc-target="ch14" data-toc-keywords="자산 관리 비품 등록 사무실 배치 3D QR 라벨 스티커 스캔 재물조사 소프트웨어">
+              <span class="toc-num" data-toc-badge="ch14">14</span>
+              <span>자산 관리·QR 라벨 재물조사</span>
+            </a>
+          </li>
+          <li>
+            <a class="toc-link" href="#ch15" data-toc-target="ch15" data-toc-keywords="엠히스 보조도구 MSE 정신상태검사 글로 쓰는 가계도 PNG">
+              <span class="toc-num" data-toc-badge="ch15">15</span>
+              <span>엠히스 보조도구 (MSE·가계도)</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- 3부 관리자용 (전체 목차 확인 가능) -->
+      <details class="toc-upcoming-details" open>
+        <summary>
+          <span>3부 · 관리자용 운영 (16~22장)</span>
+          <span class="toc-part-tag is-upcoming">3차 예정</span>
+        </summary>
+        <div style="margin-top:6px;">
+          <div class="toc-upcoming-item"><strong>16장</strong><span>계정·권한 심화 관리와 활동 로그</span></div>
+          <div class="toc-upcoming-item"><strong>17장</strong><span>홈페이지 API 자동 수신 연동</span></div>
+          <div class="toc-upcoming-item"><strong>18장</strong><span>공문 메일 연동과 알림 메일 설정</span></div>
+          <div class="toc-upcoming-item"><strong>19장</strong><span>기관 설정 고급 항목·엠히스 템플릿</span></div>
+          <div class="toc-upcoming-item"><strong>20장</strong><span>데이터 암호화 (관리자 선택 적용)</span></div>
+          <div class="toc-upcoming-item"><strong>21장</strong><span>시스템 자동·수동 업데이트</span></div>
+          <div class="toc-upcoming-item"><strong>22장</strong><span>데이터 관리와 자동·수동 백업</span></div>
+        </div>
+      </details>
+    </aside>
+
+    <!-- 오른쪽 본문 -->
+    <main class="manual-main">
+      <div class="manual-container">
+
+        <!-- 부별 빠른 이동 막대 -->
+        <div class="part-jump-bar" aria-label="부별 빠른 이동">
+          <div class="part-jump-links">
+            <a class="part-jump-pill" href="#manualMainTitle">1부 · 시작 안내 (1~6장)</a>
+            <a class="part-jump-pill is-part2" href="#part2">2부 · 직원용 실무 (7~15장) 바로가기 ↓</a>
+          </div>
+          <span class="part-jump-meta">기준 버전 v3.4.10 · 최종 수정일 2026-12-19</span>
+        </div>
+
+        <!-- 도입부 안내 시트 -->
+        <section class="intro-sheet" aria-labelledby="manualMainTitle">
+          <span class="part-kicker">1부 · 시작 안내 (처음 도입하는 센터용)</span>
+          <h1 class="intro-title" id="manualMainTitle">설치부터 첫 의뢰 등록까지, 하루 만에 끝내는 우리 센터 세팅</h1>
+          <p class="intro-lead">
+            처음 의뢰관리 시스템을 도입하면 "어느 컴퓨터에 깔아야 하나요?", "직원들은 어떻게 들어오나요?", "담당자 목록에 왜 직원 이름이 안 뜨죠?" 같은 질문이 가장 많이 나옵니다.
+            아래 <strong>1장부터 6장까지</strong> 움직이는 화면을 보며 순서대로 따라 하면 약 25분 안에 우리 센터 세팅이 모두 끝납니다.
+          </p>
+          <p style="margin:0 0 18px;font-size:0.84rem;color:var(--ink-muted);">
+            기준 버전 <strong>v3.4.10</strong> · 최종 수정일 <strong>2026-12-19</strong><br />
+            ※ 본 매뉴얼의 모든 화면은 가상의 <strong>푸른시정신건강복지센터</strong>와 익명 예시(김○○·이○○·박○○·최○○)로 촬영되었습니다.
+          </p>
+
+          <div class="roadmap-flow" aria-label="1부 6단계 순서">
+            <a class="roadmap-step" href="#ch1">
+              <span class="roadmap-step-num">1장</span>
+              <span class="roadmap-step-name">PC / NAS 설치</span>
+              <span class="roadmap-step-time">약 15분</span>
+            </a>
+            <a class="roadmap-step" href="#ch2">
+              <span class="roadmap-step-num">2장</span>
+              <span class="roadmap-step-name">초기 설정·로그인</span>
+              <span class="roadmap-step-time">약 3분</span>
+            </a>
+            <a class="roadmap-step" href="#ch3">
+              <span class="roadmap-step-num">3장</span>
+              <span class="roadmap-step-name">기관 설정 점검</span>
+              <span class="roadmap-step-time">약 2분</span>
+            </a>
+            <a class="roadmap-step" href="#ch4">
+              <span class="roadmap-step-num">4장</span>
+              <span class="roadmap-step-name">직원 계정 발급</span>
+              <span class="roadmap-step-time">약 3분</span>
+            </a>
+            <a class="roadmap-step" href="#ch5">
+              <span class="roadmap-step-num">5장</span>
+              <span class="roadmap-step-name">담당 사업 체크</span>
+              <span class="roadmap-step-time">약 1분</span>
+            </a>
+            <a class="roadmap-step" href="#ch6">
+              <span class="roadmap-step-num">6장</span>
+              <span class="roadmap-step-name">첫 의뢰 등록</span>
+              <span class="roadmap-step-time">약 2분</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- 전체 매뉴얼 3부 22장 한눈에 보기 -->
+        <section class="toc-overview-card" aria-labelledby="fullTocTitle">
+          <h2 class="toc-overview-title" id="fullTocTitle">전체 매뉴얼 지도 (1부~3부 · 총 22장)</h2>
+          <p class="toc-overview-desc">실제 프로그램의 모든 메뉴와 관리자 탭을 순서대로 다룹니다. 처음 세팅하는 날은 <strong>1부(1~6장)</strong>를, 매일 출근해 업무를 처리할 때는 <strong>2부(7~15장)</strong>를 펼쳐 따라 하세요.</p>
+          <div class="overview-grid">
+            <div class="overview-col">
+              <h3><span>1부 · 시작 안내</span><span class="toc-part-tag is-live">1~6장 수록</span></h3>
+              <ul>
+                <li>1장. Windows PC / NAS 설치하기</li>
+                <li>2장. 초기 설정 마법사와 첫 로그인</li>
+                <li>3장. 우리 센터 기관 설정 점검</li>
+                <li>4장. 직원 계정 만들어 주기</li>
+                <li>5장. 직원별 담당 사업 체크하기</li>
+                <li>6장. 첫 의뢰 등록해 보기</li>
+              </ul>
+            </div>
+            <div class="overview-col">
+              <h3><span>2부 · 직원용 실무</span><span class="toc-part-tag is-live">7~15장 수록</span></h3>
+              <ul>
+                <li>7장. 홈 대시보드·신규 의뢰 수신함</li>
+                <li>8장. 의뢰 관리·상담 노트·첨부</li>
+                <li>9장. 자살시도자 대장·부재자 추적</li>
+                <li>10장. 사례 분석 시스템 (5개 탭)</li>
+                <li>11장. 온라인 설문관리·캠페인 QR</li>
+                <li>12~15장. 통계/보고서 · 예산 · 자산 · MSE/가계도</li>
+              </ul>
+            </div>
+            <div class="overview-col">
+              <h3><span>3부 · 관리자용 운영</span><span class="toc-part-tag is-upcoming">16~22장</span></h3>
+              <ul>
+                <li>16장. 계정 심화 관리·활동 로그</li>
+                <li>17장. 홈페이지 API 자동 수신 연동</li>
+                <li>18장. 공문 메일 연동·알림 메일</li>
+                <li>19장. 기관 설정 고급·엠히스 템플릿</li>
+                <li>20장. 데이터 암호화 (선택 적용)</li>
+                <li>21~22장. 시스템 업데이트 · 데이터 백업</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================== -->
+        <!-- 1장. 설치하기 (Windows PC / Synology NAS)                       -->
+        <!-- ============================================================== -->
+        <article class="chapter-section" id="ch1">
+          <div class="chapter-head">
+            <div>
+              <span class="chapter-label">1부 시작 안내 · 1장</span>
+              <h2 class="chapter-title">설치하기 — 우리 센터 본부 컴퓨터(PC) 또는 NAS 준비</h2>
+              <p class="chapter-summary">직원마다 개인 컴퓨터에 따로 까는 프로그램이 아닙니다. 센터에서 하루 종일 켜 두는 컴퓨터(또는 NAS) 딱 한 대에만 설치하면, 옆자리 직원들은 인터넷 주소창으로 다 함께 접속합니다.</p>
+            </div>
+            <span class="chapter-meta">최초 1회 · 약 15분</span>
+          </div>
+
+          <h3>시작 전 꼭 확인할 3가지</h3>
+          <div class="manual-table-wrap">
+            <table class="manual-table">
+              <thead>
+                <tr>
+                  <th style="width:26%;">구분</th>
+                  <th style="width:37%;">일반 Windows PC에 설치 (추천·초보자용)</th>
+                  <th style="width:37%;">Synology NAS에 설치 (서버 보유 기관용)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>어떤 기관에 맞나요?</strong></td>
+                  <td>별도 서버 기계(NAS)가 없는 센터. 사무실에서 늘 켜 두는 <strong>고정 데스크톱 PC 1대</strong>(Windows 10/11, 여유 공간 10GB 이상)에 설치합니다.</td>
+                  <td>이미 사무실에 시놀로지(Synology) NAS 장비를 켜 두고 공유 폴더로 쓰고 있는 센터에 적합합니다.</td>
+                </tr>
+                <tr>
+                  <td><strong>자료는 어디 저장되나요?</strong></td>
+                  <td>설치한 PC의 <code class="inline-code">C:\referral-system\data</code> 폴더 안에만 저장되며 외부로 나가지 않습니다.</td>
+                  <td>NAS의 <code class="inline-code">/volume2/docker/imhc/app/data</code> 폴더 안에만 안전하게 보관됩니다.</td>
+                </tr>
+                <tr>
+                  <td><strong>주의할 점</strong></td>
+                  <td>퇴근할 때 이 본부 PC 전원을 끄거나 절전 모드로 들어가면 다른 직원이 접속할 수 없습니다.</td>
+                  <td>NAS 제어판에서 SSH 접속과 Container Manager(구 Docker) 패키지가 켜져 있어야 합니다.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>우리 센터 환경에 맞는 탭을 눌러 순서대로 따라 해 주세요.</p>
+
+          <!-- 설치 환경 전환 탭 -->
+          <div class="env-tabs" role="tablist" aria-label="설치 환경 선택">
+            <button type="button" class="env-tab-btn" role="tab" id="tabBtnPc" aria-selected="true" aria-controls="panelPc" data-env-tab="pc">
+              경로 A · 일반 Windows PC에 원클릭 설치하기
+              <small>압축을 풀고 마우스 우클릭 한 번으로 자동 설치합니다</small>
+            </button>
+            <button type="button" class="env-tab-btn" role="tab" id="tabBtnNas" aria-selected="false" aria-controls="panelNas" data-env-tab="nas">
+              경로 B · Synology NAS에 설치하기 (명령 프롬프트 기초부터)
+              <small>윈도우 명령 프롬프트(cmd) 여는 법부터 한 줄씩 따라 합니다</small>
+            </button>
+          </div>
+
+          <!-- 경로 A: Windows PC 설치 -->
+          <div class="env-panel" id="panelPc" role="tabpanel" aria-labelledby="tabBtnPc">
+            <figure class="media-frame">
+              <div class="media-chrome">
+                <div class="media-chrome-left">
+                  <span class="media-dots"><span></span><span></span><span></span></span>
+                  <span>Windows PC 원클릭 설치 화면 번호 안내 (①~⑤)</span>
+                </div>
+                <span class="media-badge is-diagram">번호 표시 화면 도해</span>
+              </div>
+              <img src="./assets/img-01-pc-install.png" alt="Windows PC에서 압축 풀기 후 install-windows.bat을 관리자 권한으로 실행하고 임시 초기 비밀번호와 접속 주소를 확인하는 1~5번 단계 도해" width="1120" height="680" />
+              <figcaption class="media-caption">
+                위 그림의 주황색 번호(<strong>①~⑤</strong>)와 아래 설명 번호가 서로 같습니다. 그냥 더블클릭하지 말고 반드시 <strong>② 관리자 권한으로 실행</strong>을 눌러 주세요.
+              </figcaption>
+            </figure>
+
+            <ol class="step-list">
+              <li class="step-item">
+                <span class="step-num">1</span>
+                <div class="step-body">
+                  <strong class="step-heading">설치 압축 파일(.zip) 먼저 압축 풀기</strong>
+                  <p>내려받은 압축 파일을 더블클릭해서 그 안에서 바로 실행하면 오류가 납니다. 압축 파일 위에서 <strong>마우스 오른쪽 클릭 → [모두 압축 풀기]</strong>를 눌러 바탕화면에 일반 폴더로 풀어 주세요. 폴더 안에 <code class="inline-code">install-windows</code>(톱니바퀴 아이콘)와 <code class="inline-code">install-windows.ps1</code> 두 파일이 나란히 보이면 맞습니다.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">2</span>
+                <div class="step-body">
+                  <strong class="step-heading">install-windows 파일을 우클릭해 [관리자 권한으로 실행] 누르기</strong>
+                  <p><code class="inline-code">install-windows</code>(또는 <code class="inline-code">install-windows.bat</code>) 위에서 <strong>마우스 오른쪽 버튼 → [관리자 권한으로 실행]</strong>을 클릭합니다.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">3</span>
+                <div class="step-body">
+                  <strong class="step-heading">파란색 'Windows의 PC 보호' 창이 뜨면 [추가 정보] → [실행] 누르기</strong>
+                  <p>처음 실행하는 파일이라 윈도우가 확인하는 정상 화면입니다. 창 중간의 작은 글씨 <strong><u>추가 정보</u></strong>를 누르면 아래쪽에 하얀 <strong>[실행]</strong> 버튼이 나타납니다. 이어서 "이 앱이 장치를 변경하도록 허용하시겠어요?" 창이 뜨면 <strong>[예]</strong>를 누릅니다.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">4</span>
+                <div class="step-body">
+                  <strong class="step-heading">Docker Desktop(기본 구동 프로그램) 자동 설치 및 약관 동의하기</strong>
+                  <p>검은 설치 창에서 "Docker Desktop 설치 파일을 자동으로 내려받아 실행할까요?"라고 물으면 키보드 <kbd>Enter</kbd>를 한 번 누릅니다. 설치 후 PC가 재부팅되면 자동으로 이어서 진행됩니다. 흰색 Docker 창이 처음 떴을 때 파란 <strong>[Accept]</strong>(동의)를 누르고, 로그인 화면이 나오면 <strong>회원가입하지 말고 [Continue without signing in] 또는 [Skip]</strong>을 누르세요.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">5</span>
+                <div class="step-body">
+                  <strong class="step-heading">화면에 딱 한 번 나오는 '임시 초기 비밀번호'와 '직원 접속 주소' 적어두기</strong>
+                  <p>설치가 끝나면 별표 상자 안에 임시 관리자 비밀번호와 <strong>같은 사무실 다른 직원 PC 접속 주소</strong>(예: <code class="inline-code">http://192.168.0.25:3000</code>)가 표시되고 인터넷 창이 자동으로 열립니다. 옆자리 직원들이 들어올 주소이므로 수첩에 그대로 적어 두세요.</p>
+                </div>
+              </li>
+            </ol>
+
+            <div class="caution-box">
+              <strong>설치 직후 본부 PC에서 꼭 해 둘 2가지!</strong>
+              1) 윈도우 <strong>시작 버튼 → 설정(톱니바퀴) → 시스템 → 전원 및 절전</strong>에서 절전 모드 시간을 반드시 <strong>[안 함]</strong>으로 바꾸세요. PC가 잠들면 다른 직원이 접속할 수 없습니다.<br />
+              2) <code class="inline-code">C:\referral-system\data</code> 폴더 안에 우리 센터의 모든 기록이 저장되므로 이 폴더는 절대 지우지 마세요.
+            </div>
+          </div>
+
+          <!-- 경로 B: Synology NAS 설치 (명령 프롬프트 여는 법부터) -->
+          <div class="env-panel" id="panelNas" role="tabpanel" aria-labelledby="tabBtnNas" hidden>
+            <figure class="media-frame">
+              <div class="media-chrome">
+                <div class="media-chrome-left">
+                  <span class="media-dots"><span></span><span></span><span></span></span>
+                  <span>명령 프롬프트(cmd) 열기부터 NAS 접속·실행까지 (①~⑤)</span>
+                </div>
+                <span class="media-badge is-diagram">번호 표시 화면 도해</span>
+              </div>
+              <img src="./assets/img-02-nas-cmd-ssh.png" alt="윈도우 키와 R을 눌러 cmd 명령 프롬프트를 열고 ssh로 NAS에 접속해 docker compose up -d로 실행하는 1~5번 단계 도해" width="1120" height="680" />
+              <figcaption class="media-caption">
+                명령어 창을 처음 써 보시는 분도 왼쪽 <strong>① Win + R → ② cmd 입력</strong>부터 시작해 오른쪽 노란 명령어만 그대로 복사해 붙여넣으면 됩니다.
+              </figcaption>
+            </figure>
+
+            <ol class="step-list">
+              <li class="step-item">
+                <span class="step-num">1</span>
+                <div class="step-body">
+                  <strong class="step-heading">NAS 관리 화면(DSM)에서 SSH 기능 켜고 폴더 만들기</strong>
+                  <p>인터넷 창으로 시놀로지 NAS에 로그인한 뒤 <strong>제어판 → 터미널 및 SNMP → [SSH 서비스 활성화]</strong>에 체크하고 저장합니다(기본 포트 <code class="inline-code">22</code>). 이어서 <strong>File Station</strong>을 열어 <code class="inline-code">docker</code> 공유 폴더 안에 <code class="inline-code">imhc</code> 폴더를 만들고 전달받은 <code class="inline-code">docker-compose.yml</code> 파일을 올려 둡니다.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">2</span>
+                <div class="step-body">
+                  <strong class="step-heading">내 윈도우 PC에서 '명령 프롬프트(검은 창)' 열기</strong>
+                  <p>키보드 왼쪽 아래 창문 모양 <kbd>Win</kbd> 키를 누른 채로 알파벳 <kbd>R</kbd> 키를 누르면 작은 <strong>[실행]</strong> 창이 뜹니다. 입력칸에 <code class="inline-code">cmd</code> 세 글자를 치고 <kbd>Enter</kbd>를 누르면 검은색 명령 프롬프트 창이 열립니다.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">3</span>
+                <div class="step-body">
+                  <strong class="step-heading">명령 프롬프트에서 우리 센터 NAS로 접속하기</strong>
+                  <p>아래 명령어에서 <code class="inline-code">nasadmin</code>을 우리 NAS 관리자 아이디로, <code class="inline-code">192.168.0.10</code>을 우리 NAS 내부 IP 주소로 바꿔 입력하고 <kbd>Enter</kbd>를 누릅니다. 처음 접속할 때 <code class="inline-code">Are you sure... (yes/no)?</code>라고 물으면 <code class="inline-code">yes</code>를 치고, 비밀번호를 물으면 입력 후 <kbd>Enter</kbd>를 누릅니다. <em>(보안상 비밀번호를 칠 때 화면에 별표나 글자가 전혀 안 움직여도 입력되고 있는 것이니 당황하지 말고 다 친 뒤 Enter를 누르세요!)</em></p>
+                  <div class="cmd-box">
+                    <code>ssh nasadmin@192.168.0.10 -p 22</code>
+                    <button type="button" class="copy-btn" data-copy="ssh nasadmin@192.168.0.10 -p 22">명령어 복사</button>
+                  </div>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">4</span>
+                <div class="step-body">
+                  <strong class="step-heading">폴더로 이동해 의뢰대장 서버 켜기</strong>
+                  <p>접속이 되면 아래 두 줄을 차례대로 복사해서 검은 창에서 <strong>마우스 오른쪽 클릭</strong>(자동 붙여넣기) 후 <kbd>Enter</kbd>를 누릅니다. 다시 <code class="inline-code">Password:</code>를 물으면 아까와 같은 NAS 관리자 비밀번호를 한 번 더 입력합니다.</p>
+                  <div class="cmd-box">
+                    <code>cd /volume2/docker/imhc && sudo docker compose up -d</code>
+                    <button type="button" class="copy-btn" data-copy="cd /volume2/docker/imhc && sudo docker compose up -d">명령어 복사</button>
+                  </div>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">5</span>
+                <div class="step-body">
+                  <strong class="step-heading">잘 켜졌는지 확인하고 인터넷 창으로 접속하기</strong>
+                  <p><code class="inline-code">Started</code> 표시가 나오면 아래 확인 명령어를 쳐서 <code class="inline-code">referral-system-v3</code> 옆에 <code class="inline-code">Up</code> 글자가 보이는지 확인합니다. 이제 검은 창은 닫아도 되며, 직원 PC 크롬 주소창에 <code class="inline-code">http://우리NAS주소:3000</code>(예: <code class="inline-code">http://192.168.0.10:3000</code>)을 입력해 들어갑니다.</p>
+                  <div class="cmd-box">
+                    <code>sudo docker ps</code>
+                    <button type="button" class="copy-btn" data-copy="sudo docker ps">명령어 복사</button>
+                  </div>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <h3>본부 컴퓨터 접속 주소(내부 IP)를 깜빡하고 못 적어 두셨나요?</h3>
+          <p>
+            언제든 본부 PC에서 <kbd>Win</kbd> + <kbd>R</kbd> → <code class="inline-code">cmd</code> 입력 후 <kbd>Enter</kbd> → 검은 창에 <code class="inline-code">ipconfig</code>를 치고 <kbd>Enter</kbd>를 누르면 <strong>IPv4 주소</strong> 옆에 <code class="inline-code">192.168.x.x</code> 숫자가 나옵니다. 그 숫자 뒤에 <code class="inline-code">:3000</code>(포트가 자동 변경되었다면 <code class="inline-code">C:\referral-system\selected-port.txt</code>에 적힌 번호)을 붙인 주소가 옆자리 직원들의 접속 주소입니다. 각 직원 컴퓨터 크롬에서 <strong>즐겨찾기(별표 ★)</strong>에 추가해 두세요.
+          </p>
+
+          <div class="verify-box">
+            <div class="verify-content">
+              <strong>✓ 이렇게 보이면 1장 성공입니다</strong>
+              <p>인터넷 창(크롬 또는 엣지)에 접속 주소를 넣었을 때 <strong>"의뢰대장 초기 설정"</strong> 화면이 하얗게 열립니다. (막 켜진 직후라 "사이트에 연결할 수 없음"이 떴다면 20초만 기다렸다가 <kbd>F5</kbd> 새로고침을 누르세요.)</p>
+            </div>
+            <label class="done-check-label">
+              <input type="checkbox" data-done-check="ch1" />
+              <span>1장 완료 체크</span>
+            </label>
+          </div>
+        </article>
+
+        <!-- ============================================================== -->
+        <!-- 2장. 초기 설정 마법사와 첫 로그인                                -->
+        <!-- ============================================================== -->
+        <article class="chapter-section" id="ch2">
+          <div class="chapter-head">
+            <div>
+              <span class="chapter-label">1부 시작 안내 · 2장</span>
+              <h2 class="chapter-title">초기 설정 마법사와 첫 로그인</h2>
+              <p class="chapter-summary">설치 후 처음 접속하면 딱 한 번 '초기 설정 마법사'가 열립니다. 우리 센터 이름, 팀 구성, 관할 읍·면·동, 최초 관리자 계정을 4단계로 등록하고 대시보드에 첫 로그인을 해 봅니다.</p>
+            </div>
+            <span class="chapter-meta">최초 1회 · 약 3분</span>
+          </div>
+
+          <h3>2-1. 초기 설정 마법사 4단계 끝내기</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — 초기 설정 마법사 1~4단계 완료</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-01-setup-wizard.gif" alt="의뢰대장 초기 설정 화면에서 푸른시정신건강복지센터 기관 정보, 팀 구성, 지역 목록, 관리자 계정 김○○을 입력하고 설정 완료를 누르는 움직이는 안내 화면" loading="eager" />
+            <figcaption class="media-caption">
+              1단계 기관명 → 2단계 팀/코드 → 3단계 관할 지역·의뢰경로 → 4단계 관리자 계정 순서로 입력하고 <strong>[설정 완료]</strong>를 누르면 곧바로 로그인 화면으로 바뀝니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">1단계 (기관 정보): 센터 이름과 약칭 넣기</strong>
+                <p>파란 상자에서 우리 센터가 속한 <strong>[시도]</strong>와 <strong>[시군구]</strong>를 고르면 아래 기관명·약칭·지역이 자동으로 채워집니다(직접 고쳐 적어도 됩니다). 약칭(예: <code class="inline-code">푸른시</code>)은 왼쪽 메뉴 맨 위에 항상 표시되는 짧은 이름입니다. 확인 후 <strong>[다음]</strong>을 누릅니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">2단계 (팀 / 부서): 우리 센터 팀 이름과 영문 2글자 코드 정하기</strong>
+                <p>기본으로 들어 있는 팀(예: <code class="inline-code">증진팀 JJ</code>, <code class="inline-code">회복팀 HB</code>, <code class="inline-code">자살예방센터 JY</code>, <code class="inline-code">아동청소년 AC</code>)을 우리 센터 실제 팀 구성에 맞게 고치거나 <strong>[+ 팀 추가]</strong>로 더 넣습니다. 오른쪽 영문 코드는 나중에 의뢰번호(예: <code class="inline-code">2026-JY-001</code>)를 자동으로 매길 때 쓰입니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">3</span>
+              <div class="step-body">
+                <strong class="step-heading">3단계 (지역 · 의뢰경로): 관할 읍·면·동과 의뢰경로 채우기</strong>
+                <p>시군구가 선택되어 있으면 파란 상자 오른쪽 <strong>[전체 추가]</strong> 버튼 하나로 관할 읍·면·동이 아래 칸에 한 번에 들어갑니다(줄바꿈으로 직접 적어도 됩니다). 오른쪽 <strong>의뢰경로 목록</strong>(가족, 경찰, 보건소, 병원 등)은 기본값을 확인하고 <strong>[다음]</strong>을 누릅니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">4</span>
+              <div class="step-body">
+                <strong class="step-heading">4단계 (관리자 계정): 영문+숫자 8자 이상 비밀번호로 관리자 만들기</strong>
+                <p>아이디(기본 <code class="inline-code">admin</code>), 앞으로 쓸 관리자 비밀번호 두 번, 관리자 이름을 적고 <strong>[설정 완료]</strong>를 누릅니다. <em>(만약 임시 초기 관리자 비밀번호 입력란이 함께 보이면, 1장 설치 완료 창에서 수첩에 적어 둔 임시 초기 비밀번호를 넣고 [설정 완료]를 누르면 됩니다.)</em></p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="caution-box">
+            <strong>비밀번호 입력 시 꼭 기억하세요 (가장 많이 막히는 곳!)</strong>
+            화면 안내 글자에는 '4자 이상'이라고 적혀 있어도, 실제 개인정보 보호 규칙상 <strong>영문자와 숫자를 모두 섞어서 8자 이상</strong>(예: <code class="inline-code">pureun2027</code>)으로 적어야 통과됩니다. 숫자만 적거나 8자보다 짧으면 다음으로 넘어가지 않습니다.
+          </div>
+
+          <h3>2-2. 관리자 계정으로 첫 로그인하기</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — 관리자 아이디로 첫 로그인</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-02-first-login.gif" alt="푸른시정신건강복지센터 로그인 화면에서 admin 아이디와 비밀번호를 입력해 의뢰관리 시스템 대시보드로 들어가는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              방금 4단계에서 정한 관리자 아이디와 비밀번호를 넣고 <strong>[로그인]</strong>을 누르면 우리 센터 이름이 적힌 홈 대시보드가 열립니다.
+            </figcaption>
+          </figure>
+
+          <div class="note-box">
+            <strong>자리 비움 자동 로그아웃 안내</strong>
+            개인정보 보호를 위해 일정 시간 마우스·키보드 움직임이 없으면 자동으로 로그아웃되며, 왼쪽 아래 내 이름 카드 위쪽에 남은 세션 시간이 표시됩니다. 비밀번호 입력 시 대문자 고정(<kbd>CapsLock</kbd>)이 켜져 있으면 입력칸 아래에 안내 문구가 자동으로 뜹니다.
+          </div>
+
+          <div class="verify-box">
+            <div class="verify-content">
+              <strong>✓ 이렇게 보이면 2장 성공입니다</strong>
+              <p>왼쪽 위에 우리 센터 약칭과 함께 <strong>"의뢰관리 시스템 대시보드"</strong>, <strong>"안녕하세요, ○○○님"</strong> 인사말이 보이고, 왼쪽 메뉴 맨 아래에 검은색 <strong>[관리자 페이지]</strong> 버튼이 나타납니다.</p>
+            </div>
+            <label class="done-check-label">
+              <input type="checkbox" data-done-check="ch2" />
+              <span>2장 완료 체크</span>
+            </label>
+          </div>
+        </article>
+
+        <!-- ============================================================== -->
+        <!-- 3장. 기관 설정 점검하기                                          -->
+        <!-- ============================================================== -->
+        <article class="chapter-section" id="ch3">
+          <div class="chapter-head">
+            <div>
+              <span class="chapter-label">1부 시작 안내 · 3장</span>
+              <h2 class="chapter-title">우리 센터 기관 설정 점검하기</h2>
+              <p class="chapter-summary">초기 설정 마법사에서 대략 입력했던 팀, 세부팀(분소), 지역, 의뢰경로뿐만 아니라 자살시도자 대장 열람 범위와 예산 서류 기준까지 센터 운영 방식에 맞게 다듬어 저장합니다.</p>
+            </div>
+            <span class="chapter-meta">관리자 전용 · 약 2분</span>
+          </div>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — 관리자 페이지에서 기관 설정 점검·저장</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-03-org-settings.gif" alt="왼쪽 아래 관리자 페이지를 누르고 상단 기관 설정 탭으로 이동해 설정을 확인한 뒤 기관 설정 저장 버튼을 클릭하는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              왼쪽 아래 검은색 <strong>[관리자 페이지]</strong> → 위쪽 네 번째 탭 <strong>[기관 설정]</strong>으로 들어가 아래쪽 <strong>[기관 설정 저장]</strong>을 누르면 전체 화면에 반영됩니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">왼쪽 메뉴 맨 아래 [관리자 페이지] → 상단 [기관 설정] 탭 열기</strong>
+                <p>검은색 <strong>[관리자 페이지]</strong> 버튼은 관리자 권한 계정에서만 보입니다. 클릭한 뒤 화면 위쪽 탭 줄에서 <strong>[기관 설정]</strong>을 누릅니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">우리 센터 운영 규칙 3가지 미리 확인하기</strong>
+                <p>
+                  아래로 스크롤하며 다음 항목이 우리 센터 실정과 맞는지 확인합니다.<br />
+                  · <strong>팀 및 세부팀(분소)</strong>: 분소가 있어 세부 분류(예: 회복·아청·자살·청년)를 따로 쓴다면 '세부팀 상위 부서'를 지정하고 사례회의 보고서 집계 구분을 고릅니다.<br />
+                  · <strong>자살시도자 열람 범위</strong>: 자살예방 전담팀만 자살시도자 메뉴를 볼지, 센터 전 직원이 함께 볼지 선택합니다.<br />
+                  · <strong>예산 문서 기준</strong>: 예산 관리 메뉴를 쓸 때 품의서 기준으로 볼지, 지출결의서 기준으로 볼지 고릅니다.
+                </p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">3</span>
+              <div class="step-body">
+                <strong class="step-heading">맨 아래 파란색 [기관 설정 저장] 누르기</strong>
+                <p>수정한 내용이 있으면 반드시 오른쪽 아래 <strong>[기관 설정 저장]</strong>을 누르고 브라우저를 한 번 새로고침(<kbd>F5</kbd>)해 주세요. 나중에 팀 이름을 바꾸더라도 기존 의뢰·직원 기록의 팀 이름까지 시스템이 알아서 안전하게 함께 바꿔 줍니다.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="note-box">
+            <strong>알아두기 — 데이터 암호화는 '관리자 선택 적용' 기능입니다</strong>
+            관리자 페이지 상단에 보이는 <strong>[데이터 암호화]</strong> 탭은 모든 센터가 필수로 켜야 하는 설정이 아닙니다. 기본 상태로도 바로 모든 업무를 쓸 수 있으며, 내부 보안 규정상 서버 저장 파일 암호화가 별도로 필요한 기관만 관리자가 열쇠 파일 백업 장소를 준비한 뒤 선택해서 적용하면 됩니다(자세한 방법은 3부 20장에서 안내합니다).
+          </div>
+
+          <div class="verify-box">
+            <div class="verify-content">
+              <strong>✓ 이렇게 보이면 3장 성공입니다</strong>
+              <p><strong>[기관 설정 저장]</strong> 버튼을 눌렀을 때 <em>"저장되었습니다. 새로고침 후 전체 화면에 반영됩니다."</em> 알림이 뜨고 우리 센터 팀·지역 목록이 정확히 들어 있습니다.</p>
+            </div>
+            <label class="done-check-label">
+              <input type="checkbox" data-done-check="ch3" />
+              <span>3장 완료 체크</span>
+            </label>
+          </div>
+        </article>
+
+        <!-- ============================================================== -->
+        <!-- 4장. 직원 계정 만들어 주기                                        -->
+        <!-- ============================================================== -->
+        <article class="chapter-section" id="ch4">
+          <div class="chapter-head">
+            <div>
+              <span class="chapter-label">1부 시작 안내 · 4장</span>
+              <h2 class="chapter-title">직원 계정 만들어 주기</h2>
+              <p class="chapter-summary">의뢰 기록과 상담 노트는 누가 작성·수정했는지 직원 이름별로 남으므로 공용 계정 하나를 돌려 쓰지 않고 직원마다 개인 아이디를 하나씩 만들어 줍니다.</p>
+            </div>
+            <span class="chapter-meta">관리자 전용 · 약 3분</span>
+          </div>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — [+ 사용자 추가]로 직원 계정 발급</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-04-staff-account.gif" alt="관리자 페이지 계정 관리 탭에서 사용자 추가 버튼을 눌러 staff01 아이디와 이○○ 이름, 증진팀 소속으로 직원 계정을 생성하는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              <strong>[관리자 페이지] → [계정 관리]</strong> 탭 오른쪽 위 검은색 <strong>[+ 사용자 추가]</strong> 버튼을 누르고 아이디·이름·초기 비밀번호·소속팀을 넣어 생성합니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">[관리자 페이지] → [계정 관리] 탭에서 [+ 사용자 추가] 클릭</strong>
+                <p>화면 오른쪽 위 검은색 <strong>[+ 사용자 추가]</strong> 버튼을 누르면 새 계정 입력 창이 열립니다. (직원이 수십 명으로 많다면 옆의 초록색 <strong>[계정 엑셀 가져오기]</strong>로 한 번에 올릴 수도 있습니다.)</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">아이디, 직원 성명, 초기 비밀번호, 소속팀, 권한 선택 후 [생성]</strong>
+                <p>
+                  직원 성명(예: <code class="inline-code">이○○</code>)은 의뢰대장 담당자 목록에 그대로 표시되는 이름이므로 오타 없이 적어 주세요. 초기 비밀번호는 <strong>영문+숫자 8자 이상</strong>으로 만들어 전달한 뒤, 각 직원이 첫 로그인 후 오른쪽 위 <strong>[비밀번호 변경]</strong> 버튼으로 본인만 아는 비밀번호로 바꾸도록 안내합니다.
+                </p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">3</span>
+              <div class="step-body">
+                <strong class="step-heading">역할(직원 / 매니저 / 관리자)과 추가 권한 스위치 확인하기</strong>
+                <p>일반 상담 실무자는 기본값인 <strong>사용자(직원)</strong>로 두면 됩니다. 온라인 선별 설문 업무도 맡는 직원이라면 생성된 계정 카드에서 <strong>[온라인 설문]</strong> 버튼을 한 번 눌러 <strong>허용됨 (ON)</strong>으로 켜 주세요.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="manual-table-wrap">
+            <table class="manual-table">
+              <thead>
+                <tr>
+                  <th style="width:22%;">권한(역할) 구분</th>
+                  <th>할 수 있는 업무 범위</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>사용자 (일반 직원)</strong></td>
+                  <td>의뢰 관리·자살시도자(열람 범위 내)·사례 분석·통계 조회 및 신규 등록·수정 가능. 실수로 자료가 지워지지 않도록 <strong>기록 삭제는 제한</strong>됩니다. (계정 수정 창에서 '예산 담당'만 따로 체크해 줄 수도 있습니다.)</td>
+                </tr>
+                <tr>
+                  <td><strong>매니저 (팀장급)</strong></td>
+                  <td>일반 직원의 모든 권한 + <strong>예산 금액·과목 수정 및 회계 파일 업로드</strong>, 비품 등록·수정이 가능합니다.</td>
+                </tr>
+                <tr>
+                  <td><strong>관리자</strong></td>
+                  <td>모든 업무 화면 + <strong>관리자 페이지(계정·메일·기관 설정·업데이트)</strong>, <strong>데이터 관리(백업)</strong>, 기록 삭제 및 휴지통 복원이 가능합니다.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="verify-box">
+            <div class="verify-content">
+              <strong>✓ 이렇게 보이면 4장 성공입니다</strong>
+              <p>계정 관리 목록에 우리 센터 직원들의 이름과 소속팀 카드가 초록색 활성 상태로 나란히 보이고, 옆자리 직원 PC에서도 본인 아이디로 로그인이 됩니다.</p>
+            </div>
+            <label class="done-check-label">
+              <input type="checkbox" data-done-check="ch4" />
+              <span>4장 완료 체크</span>
+            </label>
+          </div>
+        </article>
+
+        <!-- ============================================================== -->
+        <!-- 5장. 직원별 담당 사업 체크하기                                    -->
+        <!-- ============================================================== -->
+        <article class="chapter-section" id="ch5">
+          <div class="chapter-head">
+            <div>
+              <span class="chapter-label">1부 시작 안내 · 5장</span>
+              <h2 class="chapter-title">직원별 담당 사업 체크하기</h2>
+              <p class="chapter-summary">"증진팀 소속 직원이 자살예방 사업 사례도 같이 맡는데, 자살예방센터 담당자 목록에 이름이 안 나와요!" — 현장에서 가장 자주 묻는 이 상황을 체크박스 하나로 해결합니다.</p>
+            </div>
+            <span class="chapter-meta">관리자 전용 · 약 1분</span>
+          </div>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — 소속팀 외 추가 담당 사업 체크</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-05-staff-business.gif" alt="관리자 페이지 기관 설정 탭의 직원별 담당 사업 설정 표에서 증진팀 소속 이○○ 직원의 자살예방센터 체크박스를 눌러 즉시 저장됨이 표시되는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              체크박스를 누르는 즉시 서버에 반영되고 오른쪽 끝에 초록색 <strong>저장됨</strong> 글자가 표시됩니다(별도 저장 버튼 없음).
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">[관리자 페이지] → [기관 설정] 탭에서 '직원별 담당 사업 설정' 표 찾기</strong>
+                <p><code class="inline-code">기관 설정</code> 탭을 열면 중간에 가로로 팀 이름이 나열된 <strong>직원별 담당 사업 설정</strong> 표가 있습니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">겸직하거나 사례를 함께 배정받는 사업 칸에 체크하기</strong>
+                <p>본인의 원래 소속팀 칸은 회색 <code class="inline-code">소속</code> 표시로 기본 고정되어 있습니다. 그 외에 추가로 사례를 맡는 사업(예: <code class="inline-code">이○○ [증진팀]</code> 직원이 <code class="inline-code">자살예방센터</code> 사례도 담당)의 네모 칸을 클릭해 체크해 주세요.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="verify-box">
+            <div class="verify-content">
+              <strong>✓ 이렇게 보이면 5장 성공입니다</strong>
+              <p>체크한 칸이 보라색 테두리로 바뀌고 오른쪽 상태 열에 초록색 <strong>저장됨</strong>이 나타납니다. 이제 다음 6장에서 해당 팀의 의뢰를 등록할 때 담당자 선택 목록에 그 직원이 함께 뜹니다!</p>
+            </div>
+            <label class="done-check-label">
+              <input type="checkbox" data-done-check="ch5" />
+              <span>5장 완료 체크</span>
+            </label>
+          </div>
+        </article>
+
+        <!-- ============================================================== -->
+        <!-- 6장. 첫 의뢰 등록해 보기                                          -->
+        <!-- ============================================================== -->
+        <article class="chapter-section" id="ch6">
+          <div class="chapter-head">
+            <div>
+              <span class="chapter-label">1부 시작 안내 · 6장</span>
+              <h2 class="chapter-title">첫 의뢰 등록해 보기</h2>
+              <p class="chapter-summary">모든 초기 세팅이 끝났습니다! 왼쪽 메뉴 [의뢰 관리]로 이동해 연습용 가짜 의뢰 1건을 직접 등록하면서 의뢰번호가 자동으로 붙고 담당자가 연결되는 흐름을 확인해 봅니다.</p>
+            </div>
+            <span class="chapter-meta">전 직원 공통 · 약 2분</span>
+          </div>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — 신규 의뢰 등록 및 의뢰번호 자동 생성</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-06-first-referral.gif" alt="왼쪽 의뢰 관리 메뉴에서 신규 의뢰 등록 버튼을 누르고 최○○ 대상자 정보와 푸른시보건소 의뢰기관, 자살예방센터 담당팀과 이○○ 담당자를 선택해 등록하는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              5장에서 <strong>이○○(증진팀)</strong> 직원에게 자살예방센터 담당 사업을 체크해 두었기 때문에, 담당팀을 <strong>자살예방센터</strong>로 골라도 담당자 목록에서 <strong>이○○</strong>을 바로 선택할 수 있습니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">왼쪽 메뉴 [의뢰 관리] → 왼쪽 목록 맨 아래 [신규 의뢰 등록] 클릭</strong>
+                <p>사이드바 두 번째 메뉴인 <strong>[의뢰 관리]</strong>에 들어간 뒤, 화면 왼쪽 아래 파란색 <strong>[+ 신규 의뢰 등록]</strong> 버튼을 누르면 입력 창이 열립니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">위쪽 기본 인적사항(성명·연락처·성별·연령·거주 지역·주 진단명) 채우기</strong>
+                <p>별표(<code class="inline-code">*</code>)가 붙은 필수 칸을 차례로 입력합니다. 아직 정확한 연락처나 진단명을 모를 때는 <code class="inline-code">연락처 미상</code>, 주 진단명 <code class="inline-code">구분하기 어려움</code>을 고르고 나중에 상담하면서 언제든 고칠 수 있습니다. <em>(이미 등록된 분과 이름·연락처 등이 겹치면 노란색 중복 의심 안내가 자동으로 떠서 중복 접수를 막아 줍니다.)</em></p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">3</span>
+              <div class="step-body">
+                <strong class="step-heading">의뢰 상세(접수일·의뢰경로·의뢰기관)와 개입 결과(담당팀·담당자·CRI·조치결과) 고르기</strong>
+                <p>
+                  · <strong>의뢰 기관</strong>: 의뢰를 보내온 기관명(예: <code class="inline-code">푸른시보건소</code>, 가족 의뢰면 <code class="inline-code">가족</code> 등)을 적습니다.<br />
+                  · <strong>담당팀 / 담당자</strong>: 팀을 고르면 그 팀 소속 직원과 5장에서 체크한 겸직 직원이 드롭다운에 나타납니다.<br />
+                  · <strong>CRI(위험도) 및 조치 결과</strong>: 초기 접수 단계라면 위험도 등급(A~E)과 <code class="inline-code">처리중</code>(또는 <code class="inline-code">지속상담</code>)을 고릅니다.
+                </p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">4</span>
+              <div class="step-body">
+                <strong class="step-heading">오른쪽 위 파란색 [등록] 버튼 누르기</strong>
+                <p><strong>[등록]</strong>을 누르면 창이 닫히면서 왼쪽 목록에 방금 넣은 사례 카드가 생기고, 팀 영문 코드가 들어간 <strong>의뢰번호</strong>가 자동으로 부여됩니다. 한 번 등록된 사례는 이후 오른쪽 작업 화면에서 내용을 고칠 때마다 <strong>자동 저장</strong>이 작동하며, 아래쪽에서 상담 노트와 첨부 공문을 계속 쌓아 갈 수 있습니다.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="note-box">
+            <strong>연습용으로 넣은 가짜 의뢰는 어떻게 지우나요?</strong>
+            테스트 확인이 끝났다면 관리자 계정에서 해당 의뢰 화면 오른쪽 위의 <strong>[기록 삭제]</strong> 버튼을 누르세요. 휴지통으로 안전하게 이동해 실제 통계에 섞이지 않습니다.
+          </div>
+
+          <div class="verify-box">
+            <div class="verify-content">
+              <strong>✓ 이렇게 보이면 1부 시작 안내 전 과정 완료입니다!</strong>
+              <p>왼쪽 의뢰 목록에 첫 사례가 등록되어 의뢰번호 배지가 붙고, 옆자리 직원 컴퓨터에서도 같은 화면이 실시간으로 보이면 우리 센터 도입 세팅이 100% 끝난 것입니다.</p>
+            </div>
+            <label class="done-check-label">
+              <input type="checkbox" data-done-check="ch6" />
+              <span>6장 완료 체크</span>
+            </label>
+          </div>
+        </article>
+
+
+        <!-- ============================================================== -->
+        <!-- 2부 도입부 안내 시트 (7장 ~ 15장)                               -->
+        <!-- ============================================================== -->
+        <section class="intro-sheet is-part2" id="part2" aria-labelledby="part2MainTitle">
+          <span class="part-kicker is-part2">2부 · 직원용 실무 안내 (매일 쓰는 업무 화면 · 7~15장)</span>
+          <h2 class="intro-title" id="part2MainTitle">출근 후 홈 수신함 확인부터 상담 기록, 통계, 예산·자산, 보조도구까지</h2>
+          <p class="intro-lead">
+            2부는 센터 실무자와 팀장이 매일 여는 왼쪽 메뉴 위에서 아래 순서대로 구성했습니다.
+            어느 버튼을 눌러야 저장이 되는지, 실수로 잘못 눌렀을 때 어떻게 되돌리는지, 개인정보가 담긴 파일을 다룰 때 무엇을 조심해야 하는지까지 실제 움직이는 화면으로 안내합니다.
+          </p>
+          <p style="margin:0 0 18px;font-size:0.84rem;color:var(--ink-muted);">
+            기준 버전 <strong>v3.4.10</strong> · 최종 수정일 <strong>2026-12-19</strong><br />
+            ※ 모든 화면과 사례는 가상의 <strong>푸른시정신건강복지센터</strong> 및 익명 합성 데이터(김○○·이○○·박○○·최○○·오○○·문○○·배○○·양○○, 연락처 미상)로만 제작되었습니다.
+          </p>
+
+          <div class="roadmap-flow is-nine" aria-label="2부 9개 장 바로가기">
+            <a class="roadmap-step" href="#ch7">
+              <span class="roadmap-step-num">7장 · 홈</span>
+              <span class="roadmap-step-name">대시보드·신규 의뢰 수신함</span>
+              <span class="roadmap-step-time">공문 미리보기·배정·알림 종</span>
+            </a>
+            <a class="roadmap-step" href="#ch8">
+              <span class="roadmap-step-num">8장 · 의뢰 관리</span>
+              <span class="roadmap-step-name">상담 노트·첨부·MHIS 채우기</span>
+              <span class="roadmap-step-time">필터·자동저장·회신서·인쇄</span>
+            </a>
+            <a class="roadmap-step" href="#ch9">
+              <span class="roadmap-step-num">9장 · 자살시도자</span>
+              <span class="roadmap-step-name">엑셀 격자·부재 추적·파기</span>
+              <span class="roadmap-step-time">전체화면·마스킹·공유 링크</span>
+            </a>
+            <a class="roadmap-step" href="#ch10">
+              <span class="roadmap-step-num">10장 · 사례 분석</span>
+              <span class="roadmap-step-name">사례 분석 시스템 (5개 탭)</span>
+              <span class="roadmap-step-time">실적 엑셀·ISP·풀브리핑</span>
+            </a>
+            <a class="roadmap-step" href="#ch11">
+              <span class="roadmap-step-num">11장 · 온라인 설문</span>
+              <span class="roadmap-step-name">캠페인 QR·척도 채점·배정</span>
+              <span class="roadmap-step-time">PHQ-9/GAD-7·의뢰 전환</span>
+            </a>
+            <a class="roadmap-step" href="#ch12">
+              <span class="roadmap-step-num">12장 · 통계/보고서</span>
+              <span class="roadmap-step-name">지역별 통계·사례회의·실적</span>
+              <span class="roadmap-step-time">5개 통계 탭·보고서 인쇄</span>
+            </a>
+            <a class="roadmap-step" href="#ch13">
+              <span class="roadmap-step-num">13장 · 예산 관리</span>
+              <span class="roadmap-step-name">과목 잔액·품의 업로드·검수</span>
+              <span class="roadmap-step-time">수기 대조·전년도 과목 복사</span>
+            </a>
+            <a class="roadmap-step" href="#ch14">
+              <span class="roadmap-step-num">14장 · 자산 관리</span>
+              <span class="roadmap-step-name">비품·도면 배치·QR 재물조사</span>
+              <span class="roadmap-step-time">9개 탭·스티커 출력·스캔</span>
+            </a>
+            <a class="roadmap-step" href="#ch15">
+              <span class="roadmap-step-num">15장 · 보조도구</span>
+              <span class="roadmap-step-name">MSE 보조도구 · 가계도</span>
+              <span class="roadmap-step-time">문장 자동 조합·PNG 저장</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- ============================================================== -->
+        <!-- 7장. 홈 대시보드와 신규 의뢰 수신함                              -->
+        <!-- ============================================================== -->
+        <article class="chapter-section" id="ch7">
+          <div class="chapter-head">
+            <div>
+              <span class="chapter-label">2부 직원용 실무 · 7장</span>
+              <h2 class="chapter-title">홈 대시보드와 신규 의뢰 수신함</h2>
+              <p class="chapter-summary">아침에 로그인하면 가장 먼저 열리는 화면입니다. 기관 공문 메일이나 센터 홈페이지로 들어온 새 의뢰를 미리 보고 담당자를 정해 대장으로 가져오며, 오늘 연락할 내 업무 대기열과 사내 알림을 한눈에 확인합니다.</p>
+            </div>
+            <span class="chapter-meta">메뉴 위치: 홈</span>
+          </div>
+
+          <h3>7-1. 신규 의뢰 수신함에서 공문 확인하고 의뢰대장으로 가져오기</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — 신규 의뢰 수신함 미리보기·배정·의뢰 등록 전환</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-07-home-inbox.gif" alt="홈 화면 알림 및 신규 의뢰 수신함에서 오○○ 공문 의뢰 항목을 펼쳐 왼쪽 공문 이미지를 확인하고 담당팀 배정 후 신규 의뢰 등록 버튼을 눌러 대장 입력창을 여는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              메일로 들어온 공문 의뢰는 왼쪽에 첨부 문서 미리보기가, 오른쪽에 자동 추출된 인적사항과 배정 칸이 나란히 열려 원본을 보면서 바로 등록할 수 있습니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">노란색 [알림 / 신규 의뢰] 상자에서 새로 들어온 항목 클릭하기</strong>
+                <p>새로 도착한 의뢰가 있으면 왼쪽 메뉴 <strong>[홈]</strong> 옆에 빨간 숫자 배지가 붙고 상자 색깔이 노란색으로 바뀝니다. 오른쪽 위에서 <strong>[전체 / 우리 팀 / 내 담당]</strong> 범위를 골라 볼 수 있으며, 항목 줄을 클릭하면 아래로 상세 내용이 펼쳐집니다. 최신 내역을 즉시 확인하려면 <strong>[새로고침]</strong>을 누릅니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">첨부 공문 원본을 대조하고 담당팀·담당자 배정하기</strong>
+                <p>공문 메일 인입 건은 왼쪽 화면에 PDF·한글(HWP)·스캔 이미지가 바로 보입니다. 손글씨 팩스처럼 글자가 흐릿해 <code class="inline-code">항목을 읽지 못했어요 · 원본 확인 필요</code> 안내가 적혀 있다면 왼쪽 문서를 눈으로 보며 오른쪽 칸에 성명·연락처를 직접 적어 넣을 수 있습니다. 접수·배정 권한이 있는 팀장이나 관리자는 여기서 <strong>담당팀</strong>과 <strong>담당 직원</strong>을 먼저 지정합니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">3</span>
+              <div class="step-body">
+                <strong class="step-heading">파란색 [신규 의뢰 등록]을 눌러 정식 대장에 올리기</strong>
+                <p><strong>[신규 의뢰 등록]</strong>을 누르면 <strong>[의뢰 관리]</strong> 등록 창으로 이동하면서 수신함에 있던 이름·나이·의뢰기관·의뢰사유가 자동으로 채워집니다. 필수 항목(위험도 CRI 등)만 마저 고르고 <strong>[등록]</strong>을 누르면 의뢰번호가 부여되며 수신함 대기 목록에서는 깔끔하게 정리됩니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">4</span>
+              <div class="step-body">
+                <strong class="step-heading">자살 관련 공문은 아래쪽 [자살 관련 메일 검토함]에서 별도 확인</strong>
+                <p>응급실·경찰·소방 등에서 자살 관련 키워드가 포함된 공문이 들어오면 일반 수신함과 섞이지 않고 바로 아래 <strong>자살 관련 메일 검토함</strong>으로 따로 분류됩니다(자살시도자 열람 권한이 있는 직원에게만 표시). 확인 후 자살시도자 대장으로 바로 등록할 수 있습니다.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="note-box">
+            <strong>자주 막히는 곳 — 실수로 [제외]를 눌러 수신함에서 사라졌어요!</strong>
+            스팸이나 안내 공문인 줄 알고 빨간 <strong>[제외]</strong> 버튼을 눌렀더라도 걱정하지 마세요. 홈 화면 맨 아래로 스크롤하면 <strong>[제외한 신규 의뢰]</strong> 접힘 상자가 있으며, 언제든 펼쳐서 다시 복원할 수 있습니다.
+          </div>
+
+          <h3>7-2. 현황 카드·내 업무 대기열과 사내 알림 종(🔔) 활용하기</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — 현황·내 업무 대기열 확인 및 알림 종으로 바로 열기</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-08-home-bell-queue.gif" alt="홈 화면 아래쪽 현황 카드와 내 업무 대기열을 확인한 뒤 왼쪽 상단 알림 종 아이콘을 눌러 배정 사례 JY-26-001로 바로 이동하는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              왼쪽 위 센터 이름 옆의 <strong>종 모양 아이콘(🔔)</strong>을 누르면 나에게 새로 배정된 의뢰나 우선 검토 설문 알림이 뜨고, 클릭 한 번으로 해당 사례 화면이 열립니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">진행·종결 현황 카드와 [내 업무 대기열] 점검하기</strong>
+                <p>수신함 아래에는 우리 센터 전체(또는 선택한 팀)의 총 의뢰·개입중·종결·이번 달 신규 건수 카드와 함께, 내가 맡은 미종결 사례·다음 연락일이 오늘이거나 지난 사례를 모아 보여 주는 <strong>내 업무 대기열</strong>이 표시됩니다. 카드를 누르면 해당 목록으로 곧장 이동합니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">왼쪽 상단 알림 종(🔔)으로 새 배정 놓치지 않기</strong>
+                <p>팀장이 내 앞으로 새 의뢰나 온라인 설문을 배정하면 왼쪽 위 종 아이콘에 빨간 숫자가 뜹니다. 종을 눌러 알림 목록을 열고 항목을 클릭하면 복잡한 검색 없이 그 대상자 상세 화면으로 바로 이동합니다. 알림 창 안에서는 개인정보 보호를 위해 실명 대신 의뢰번호 중심으로 안전하게 표시됩니다.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="verify-box">
+            <div class="verify-content">
+              <strong>✓ 이렇게 보이면 7장 성공입니다</strong>
+              <p>수신함에 들어온 공문 의뢰를 미리 보고 대장 등록 창으로 넘길 수 있으며, 알림 종을 눌러 내게 배정된 사례로 바로 이동할 수 있습니다.</p>
+            </div>
+            <label class="done-check-label">
+              <input type="checkbox" data-done-check="ch7" />
+              <span>7장 완료 체크</span>
+            </label>
+          </div>
+        </article>
+
+        <!-- ============================================================== -->
+        <!-- 8장. 일반 의뢰 관리와 상담 기록·첨부                             -->
+        <!-- ============================================================== -->
+        <article class="chapter-section" id="ch8">
+          <div class="chapter-head">
+            <div>
+              <span class="chapter-label">2부 직원용 실무 · 8장</span>
+              <h2 class="chapter-title">의뢰 관리 · 상담 노트 · 첨부파일</h2>
+              <p class="chapter-summary">일반 상담 의뢰의 접수부터 전화·내소 상담 노트 누적, 공문 첨부 미리보기, 엠히스(MHIS) 자동 입력 도우미, 회신서 엑셀 다운로드와 인쇄까지 실무자가 가장 오래 머무는 핵심 화면입니다.</p>
+            </div>
+            <span class="chapter-meta">메뉴 위치: 의뢰 관리</span>
+          </div>
+
+          <h3>8-1. 필터로 내 사례 찾고 상담 노트 남기기 (자동 저장)</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — 개입중 필터 검색 및 상담 노트 템플릿 기록 추가</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-09-referral-filter-note.gif" alt="의뢰 관리에서 개입중만 보기 스위치를 켜고 최○○ 사례를 선택한 뒤 상담 개입 이력에서 템플릿 버튼을 눌러 상담 노트를 작성하고 기록 추가를 누르는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              한 번 등록된 사례는 오른쪽 상세 화면에서 항목을 바꾸거나 노트를 추가할 때마다 <strong>자동 저장</strong>이 작동해 따로 저장 버튼을 찾지 않아도 됩니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">검색창·팀·위험도(CRI)·[개입중만 보기] 스위치로 원하는 사례 찾기</strong>
+                <p>왼쪽 목록 위 검색창에 대상자 이름, 의뢰번호(예: <code class="inline-code">JY-26-001</code>), 의뢰기관, 담당자 이름 중 아무것이나 입력하면 즉시 추려집니다. 아래 드롭다운에서 팀과 위험도 등급을 고를 수 있고, <strong>[개입중만 보기]</strong> 초록 스위치를 켜 두면 이미 종결된 사례가 숨겨져 현재 진행 중인 사례만 깔끔하게 남습니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">오른쪽 상세 화면 아래 [상담/개입 이력]에서 상담 노트 쌓기</strong>
+                <p>사례 카드를 클릭한 뒤 오른쪽 화면을 아래로 내리면 <strong>상담/개입 이력</strong> 입력칸이 있습니다. 초기 면담 항목을 빠뜨리지 않으려면 회색 <strong>[템플릿]</strong> 버튼을 먼저 눌러 기본 양식(자살시도력·약물·지지체계·주호소·현상황)을 불러온 뒤 내용을 채우고 검은색 <strong>[기록 추가]</strong>를 누르세요.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">3</span>
+              <div class="step-body">
+                <strong class="step-heading">작성된 상담 노트 수정하거나 모니터링(미등록) 목록으로 옮기기</strong>
+                <p>이미 추가한 노트 카드에 마우스를 올리면 오른쪽 위에 작은 <strong>연필 아이콘(수정)</strong>과 <strong>휴지통 아이콘(삭제)</strong>이 나타납니다. 아직 정식 등록 전이라 별도로 지켜봐야 하는 후보 사례는 왼쪽 카드 아래의 <strong>[모니터링 이동 →]</strong>을 눌러 상단 <strong>[미등록]</strong> 탭에 따로 모아 두고, 정식 개입이 결정되면 <strong>[대장 복구]</strong>로 되돌릴 수 있습니다.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="caution-box">
+            <strong>자주 막히는 곳 — 상담 노트 칸에 글자만 치고 다른 사례를 눌렀더니 노트가 안 남았어요!</strong>
+            위쪽 기본 정보(진단명·조치결과·종결 스위치 등)는 값을 바꾸면 곧바로 자동 저장되지만, 아래쪽 새 상담 노트 입력칸은 작성 중이던 임시 글과 확정된 기록을 구분하기 위해 반드시 검은색 <strong>[기록 추가]</strong> 버튼을 한 번 눌러 아래쪽 카드 목록으로 내려보내야 정식 이력으로 저장됩니다. 작성 중인 글이 남아 있을 때 다른 메뉴로 이동하려고 하면 확인 안내창이 먼저 잡아 줍니다.
+          </div>
+
+          <h3>8-2. 첨부 공문 미리보기와 엠히스(MHIS) 자동 입력 도우미</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — 첨부 공문 바로 보기 및 [MHIS에 채우기] 도우미</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-10-referral-attachment-mhis.gif" alt="의뢰 상세 하단에서 첨부된 공문 파일을 클릭해 미리보기를 확인하고 상단 MHIS에 채우기 버튼을 눌러 접수상담 항목 자동 채우기 순서를 확인하는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              공문 파일을 컴퓨터에 매번 다시 내려받지 않아도 화면 안에서 바로 펼쳐 볼 수 있으며, <strong>[MHIS에 채우기]</strong>로 두 번 타이핑하는 수고를 덜 수 있습니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">하단 고정 막대의 [+ 파일 추가]와 클릭 미리보기</strong>
+                <p>오른쪽 화면 맨 아래 파란색 <strong>[+ 파일 추가]</strong> 버튼을 눌러 의뢰 공문이나 동의서 PDF(최대 50MB)를 첨부합니다. 메일 수신함에서 넘어온 한글(<code class="inline-code">.hwp</code>)·PDF·스캔 이미지 파일도 <strong>첨부된 파일</strong> 목록에 함께 보관되며, 파일 이름을 클릭하면 화면 아래에서 미리보기 창이 바로 올라옵니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">상단 [MHIS에 채우기] 버튼으로 엠히스 중복 입력 줄이기</strong>
+                <p>의뢰대장에 적은 인적사항을 보건복지부 엠히스(MHIS) 화면에 똑같이 다시 쳐야 할 때 상세 화면 오른쪽 위의 <strong>[MHIS에 채우기]</strong>를 누릅니다.</p>
+                <p style="margin-top:6px;">
+                  ① 채울 서식(예: <code class="inline-code">접수상담</code>)을 고르고 채워질 값 목록을 눈으로 확인합니다.<br />
+                  ② 처음 한 번만 <strong>[PC 도우미 내려받기]</strong>로 작은 보조 파일을 실행해 둡니다(하루 한 번이면 충분).<br />
+                  ③ 엠히스 화면의 첫 입력칸을 마우스로 찍은 뒤 키보드 <kbd>F8</kbd>(한 칸씩 채우기) 또는 <kbd>F9</kbd>(직접 입력 칸 앞까지 연속 채우기)를 누르고, 마지막 저장 버튼은 실무자가 직접 눈으로 확인한 뒤 누릅니다.
+                </p>
+              </div>
+            </li>
+          </ol>
+
+          <h3>8-3. 종결 처리 및 회신서 엑셀 다운로드 · 선택 출력</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — 대상자 체크 선택 후 회신서 엑셀 및 인쇄 요약 출력</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-11-referral-close-export.gif" alt="왼쪽 의뢰 목록에서 체크박스로 사례 2건을 선택해 상단에 나타난 선택 회신서 엑셀 및 선택 출력 버튼을 누르고 출력 옵션을 확인하는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              개인정보 과다 유출을 막기 위해 전체 일괄 다운로드 대신 <strong>꼭 필요한 대상자만 체크박스로 골라</strong> 회신서 엑셀과 인쇄물을 뽑도록 설계되어 있습니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">개입 종료 시 [조치 결과]와 [종결 상태] 스위치 켜기</strong>
+                <p>상담이 마무리되면 오른쪽 <strong>개입 결과</strong> 구역에서 조치 결과(예: <code class="inline-code">정보제공 후 종결</code>, <code class="inline-code">등록관리</code> 등)를 고르고 아래쪽 <strong>종결 상태</strong> 스위치를 켜서 <code class="inline-code">종결</code>로 바꿉니다(조치 결과에 '종결'이 포함된 항목을 고르면 종결 스위치가 자동으로 함께 켜집니다).</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">왼쪽 카드 체크박스 선택 → [선택 회신서 엑셀] 또는 [선택 출력]</strong>
+                <p>의뢰기관에 보낼 회신서나 회의용 종이 출력물이 필요할 때는 왼쪽 목록 카드 왼쪽 위의 <strong>네모 체크박스</strong>를 하나 이상 클릭합니다. 그러면 목록 바로 위에 초록색 <strong>[선택 회신서 엑셀]</strong> 버튼과 남색 <strong>[선택 출력]</strong> 버튼이 나타납니다. 출력 창에서는 세부 상담 노트까지 함께 인쇄할지 요약표만 인쇄할지 선택할 수 있습니다.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="verify-box">
+            <div class="verify-content">
+              <strong>✓ 이렇게 보이면 8장 성공입니다</strong>
+              <p>내 담당 사례를 필터로 빠르게 찾아 상담 노트와 첨부 공문을 남길 수 있고, 필요한 건만 체크해 회신서 엑셀과 인쇄 요약본을 뽑을 수 있습니다.</p>
+            </div>
+            <label class="done-check-label">
+              <input type="checkbox" data-done-check="ch8" />
+              <span>8장 완료 체크</span>
+            </label>
+          </div>
+        </article>
+
+        <!-- ============================================================== -->
+        <!-- 9장. 자살시도자 대장과 부재자 추적 (파기·마스킹·공유 주의 포함)    -->
+        <!-- ============================================================== -->
+        <article class="chapter-section" id="ch9">
+          <div class="chapter-head">
+            <div>
+              <span class="chapter-label">2부 직원용 실무 · 9장</span>
+              <h2 class="chapter-title">자살시도자 대장과 부재자 추적</h2>
+              <p class="chapter-summary">경찰·소방 등에서 연계되는 자살시도자(자살예방법 제12조의2) 전용 대장입니다. 엑셀과 똑같은 격자 화면에서 빠르게 편집하고, 연락이 닿지 않는 부재자 회차를 놓치지 않고 추적하며, 서비스 거부 시 개인정보 파기 증빙과 익명 보호까지 한 화면에서 처리합니다.</p>
+            </div>
+            <span class="chapter-meta">메뉴 위치: 자살시도자</span>
+          </div>
+
+          <div class="note-box">
+            <strong>왼쪽 메뉴에 [자살시도자]가 안 보인다면?</strong>
+            기관 설정의 '자살시도자 열람 범위'가 <strong>자살예방팀 전용</strong>으로 되어 있으면 자살예방센터 소속(또는 5장에서 자살예방센터 담당 사업을 체크받은 겸직 직원)과 관리자에게만 메뉴가 보입니다. 업무상 열람이 필요하다면 관리자에게 5장 담당 사업 체크를 요청하세요.
+          </div>
+
+          <h3>9-1. 엑셀 격자 보기 · 전체화면 전환 · 원하는 열만 골라 보기</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — 엑셀 격자 [전체화면] 전환, 열 숨기기, 셀 직접 편집</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-12-suicide-excel-grid.gif" alt="자살시도자 관리 화면에서 표 통계 한눈에 엑셀 격자를 전체화면으로 넓히고 열 표시 설정과 셀 클릭 편집 후 Esc로 전체화면을 종료하는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              상단에서 <strong>[표 · 통계 한눈에]</strong>(엑셀식 격자), <strong>[전체 통계표 (제12조 2)]</strong>, <strong>[기존 카드 보기]</strong> 3가지 화면을 언제든 오갈 수 있습니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">[전체화면] 버튼으로 모니터 가득 넓게 쓰고 <kbd>Esc</kbd>로 빠져나오기</strong>
+                <p>열이 많은 공식 대장을 답답함 없이 보려면 표 오른쪽 위의 <strong>[전체화면]</strong> 버튼을 누르세요. 왼쪽 사이드바와 상단 제목이 숨겨지면서 진짜 엑셀 프로그램처럼 화면 전체가 표로 바뀝니다. 다시 원래 메뉴로 돌아갈 때는 오른쪽 위 <strong>[전체화면 종료 (Esc)]</strong>를 누르거나 키보드 <kbd>Esc</kbd> 키를 누르면 됩니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">새 대상자 추가와 셀 직접 클릭 수정 (자동 저장)</strong>
+                <p>왼쪽 위 검은색 <strong>[+ 신규 등록]</strong> 버튼을 누르면 안내가 친절한 입력 창으로 등록할 수 있고, 표 위쪽 초록색 <strong>[+ 새 행 추가]</strong>를 누르면 엑셀처럼 빈 줄이 바로 생겨 키보드 방향키와 마우스로 칸마다 바로 고칠 수 있습니다. 셀 값을 바꾸면 표 위쪽에 <code class="inline-code">저장됨 (시각)</code>이 즉시 표시됩니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">3</span>
+              <div class="step-body">
+                <strong class="step-heading">열 표시 버튼으로 지금 안 보는 열 숨기기</strong>
+                <p>표 도구줄의 <strong>[열 표시]</strong> 버튼을 누르면 의뢰기관·의뢰자 정보 등 당장 보지 않는 열의 체크를 풀어 화면을 간결하게 줄일 수 있습니다. 각 열 제목 오른쪽의 작은 깔때기 아이콘을 누르면 엑셀 필터처럼 특정 값만 추려 볼 수도 있습니다.</p>
+              </div>
+            </li>
+          </ol>
+
+          <h3>9-2. 부재자 연락 회차 추적과 개인정보 파기 · 증빙 기록</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — [부재 개입 대상] 필터·회차 기록 및 파기 행 익명 마스킹</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-13-suicide-absence-disposal.gif" alt="자살시도자 대장에서 부재 개입 대상 버튼으로 연락 추적 사례만 모아 회차를 올리고 개인정보파기 처리된 26-005 행이 익명 마스킹과 파기 증빙으로 보호되는 모습을 확인하는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              전화를 받지 않는 대상자를 수첩에 따로 적어 둘 필요 없이 <strong>[부재 개입 대상]</strong> 버튼 하나로 오늘 연락할 명단과 남은 기한을 바로 챙길 수 있습니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">상단 [부재 개입 대상] 버튼으로 연락 추적 사례만 모아 보기</strong>
+                <p>검색창 옆의 시계 모양 <strong>[부재 개입 대상]</strong> 버튼을 누르면 현재 부재 추적이 진행 중인 대상자만 바로 걸러집니다. 옆의 <strong>[기간·상세 필터]</strong>를 열면 <em>개입 진행중 / 개입 기간 지남 / 개입 회차 완료</em>별로 더 세밀하게 나누어 볼 수 있습니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">상세 편집 창에서 부재 시작일 · 완료 회차(+) · 목표 회차 기록하기</strong>
+                <p>대상자의 <strong>부재 개입</strong> 칸을 클릭(또는 행 상세 편집 열기)하면 <strong>부재 개입 추적</strong> 구역이 나옵니다. 첫 부재 발생일을 넣고 전화·문자 시도를 마칠 때마다 <strong>[+]</strong> 버튼으로 완료 회차(예: <code class="inline-code">1 / 3회</code> → <code class="inline-code">2 / 3회</code>, 기본 기간 14일)를 올려 저장하세요. 기한이 지나면 주황·빨간 경고 배지로 알려 줍니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">3</span>
+              <div class="step-body">
+                <strong class="step-heading">서비스 거부·연락 두절 종결 시 [개인정보파기]와 [파기 증빙자료] 남기기</strong>
+                <p>대상자가 상담을 명시적으로 거부하거나 법정 파기 사유에 해당하면 <strong>처리구분</strong>을 <code class="inline-code">개인정보파기</code>로 바꾸고, 파기 사유(서비스거부·파기요청·오류의뢰·지속부재 등), 파기 일자, 그리고 <strong>파기 증빙자료</strong>(문자발송·공문·녹취·기타 등 복수 선택 가능)를 반드시 함께 체크해 둡니다.</p>
+              </div>
+            </li>
+          </ol>
+
+          <h3>9-3. 일반 의뢰대장으로 이관 · 엑셀 내려받기 · 팀즈 공유 링크</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — 팀즈 공유 링크 보안 설정 확인 및 [의뢰대장 작성] 이관</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-14-suicide-transfer-share.gif" alt="자살시도자 화면에서 팀즈 링크 공유 보안 설정 창을 확인한 뒤 서비스 동의 행을 선택하고 의뢰대장 작성 버튼을 눌러 일반 의뢰 등록 화면으로 이관하는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              서비스에 동의해 지속 상담으로 넘어가는 대상자는 다시 처음부터 칠 필요 없이 <strong>[의뢰대장 작성]</strong> 버튼 한 번으로 일반 의뢰 관리에 연결합니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">서비스 동의 사례를 일반 [의뢰 관리]로 이관하기</strong>
+                <p>지속 사례관리나 일반 상담으로 이어질 대상자 행을 클릭해 선택한 뒤, 표 왼쪽 위의 검은색 <strong>[의뢰대장 작성]</strong> 버튼(카드 보기에서는 이관 버튼)을 누릅니다. 성명·연락처·거주지·자살 위험도 정보가 그대로 채워진 신규 의뢰 창이 열려 중복 입력 없이 등록됩니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">[선택 열 내려받기]와 [공식 양식 내려받기] 구분해 쓰기</strong>
+                <p>
+                  · <strong>[선택 열 내려받기]</strong>: 지금 화면의 <strong>[열 표시]</strong>에서 숨긴 열은 빼고, 켠 열만 깔끔하게 엑셀로 내려받습니다. 내부 공유 시 불필요한 민감 열을 뺄 때 유용합니다.<br />
+                  · <strong>[공식 양식 내려받기]</strong>: 제12조의2 보고용 고정 열(A~R열)과 월별 통계 수식 시트가 포함된 공식 엑셀 통합문서로 내려받습니다.<br />
+                  · 왼쪽의 <code class="inline-code">메모·비고 포함</code> 체크박스는 기본이 <strong>해제(미포함)</strong>입니다. 외부 제출용 엑셀을 뽑을 때는 상담 메모가 딸려 나가지 않도록 해제 상태를 유지하세요.
+                </p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="caution-box">
+            <strong>필독 보안 수칙 — 개인정보 파기 · 익명 마스킹 · 공유 링크 3가지 주의사항!</strong>
+            1) <strong>개인정보 파기 후 되돌리기 제한</strong>: 한 번 <code class="inline-code">개인정보파기</code>로 저장하면 일반 직원이나 공유 링크 화면에서는 상태를 다시 되돌릴 수 없습니다(오입력 해제는 관리자만 가능). 또한 기관 설정에서 <em>파기 기록 익명화(마스킹)</em>가 켜져 있으면 성명·연락처·비고가 즉시 익명 보호되어 편집과 일반 의뢰 이관이 차단됩니다.<br />
+            2) <strong>팀즈 공유 링크(<code class="inline-code">[팀즈 링크 공유]</code>, 관리자 전용)</strong>: 링크를 켤 때는 반드시 <strong>8자 이상 전용 비밀번호</strong>와 <strong>만료 기한</strong>을 함께 설정하고, 링크 주소와 비밀번호는 서로 다른 경로(예: 링크는 팀즈 채널, 비밀번호는 구두·별도 메시지)로 전달하세요. 협업이 끝나거나 담당자가 바뀌면 즉시 <strong>링크 끄기</strong> 또는 <strong>새 링크 재발급</strong>(기존 링크 즉시 차단)을 실행해야 합니다.<br />
+            3) <strong>내려받은 엑셀 파일 보관 주의</strong>: PC로 내려받은 대장 엑셀 파일은 공용 바탕화면에 방치하지 말고, 보고·제출이 끝나는 즉시 암호 걸린 보안 폴더로 옮기거나 영구 삭제(<kbd>Shift</kbd> + <kbd>Delete</kbd>)해 주세요.
+          </div>
+
+          <div class="verify-box">
+            <div class="verify-content">
+              <strong>✓ 이렇게 보이면 9장 성공입니다</strong>
+              <p>전체화면 엑셀 격자에서 대장을 다루고, 부재자 연락 회차와 파기 증빙을 정확히 남기며, 서비스 동의 사례를 일반 의뢰대장으로 안전하게 이관할 수 있습니다.</p>
+            </div>
+            <label class="done-check-label">
+              <input type="checkbox" data-done-check="ch9" />
+              <span>9장 완료 체크</span>
+            </label>
+          </div>
+        </article>
+
+        <!-- ============================================================== -->
+        <!-- 10장. 사례 분석 시스템 (5개 분석 탭)                             -->
+        <!-- ============================================================== -->
+        <article class="chapter-section" id="ch10">
+          <div class="chapter-head">
+            <div>
+              <span class="chapter-label">2부 직원용 실무 · 10장</span>
+              <h2 class="chapter-title">사례 분석 시스템 (5개 분석 탭)</h2>
+              <p class="chapter-summary">엠히스(MHIS)에서 내려받은 상담·ISP 엑셀 파일을 한 번에 끌어다 놓으면, 손으로 수식을 걸지 않아도 상담사별 실적부터 ISP 수립률, 사례회의용 풀브리핑 표까지 5개 탭으로 자동 분석해 줍니다.</p>
+            </div>
+            <span class="chapter-meta">메뉴 위치: 사례 분석 시스템</span>
+          </div>
+
+          <h3>10-1. 엠히스 실적 엑셀 파일 올리기와 1~3번 분석 탭 읽기</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — 실적 엑셀 일괄 업로드 및 상담사별·일반·회원/월별 탭 조회</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-15-case-analysis-upload.gif" alt="사례 분석 시스템에 개별상담 자원조정 일반상담 등퇴록 ISP수립 엑셀 5종을 업로드하여 자동 진단과 상담사별 일반상담 회원 월별 분석 탭을 확인하는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              처음 써 보신다면 화면 왼쪽의 파란 <strong>[샘플 양식 다운로드]</strong> 버튼을 눌러 예시 엑셀 파일 구조를 먼저 눈으로 확인해 볼 수 있습니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">준비할 엑셀 파일 확인하기 (필수 4종 + 선택 1종)</strong>
+                <p>
+                  엠히스에서 조회 기간을 맞춰 내려받은 아래 파일들을 한꺼번에 마우스로 끌어다 놓거나 오른쪽 파란 <strong>[파일 선택]</strong> 버튼으로 모두 골라 올립니다.<br />
+                  · <strong>필수 4종</strong>: ① <code class="inline-code">개별상담내역</code> ② <code class="inline-code">자원조정내역</code> ③ <code class="inline-code">일반상담(접수상담대장)</code> ④ <code class="inline-code">ISP수립정보</code><br />
+                  · <strong>선택 1종</strong>: ⑤ <code class="inline-code">등퇴록대장</code> (함께 올리면 이미 퇴록한 회원을 풀브리핑 대상에서 자동으로 빼 줍니다.)<br />
+                  <em>※ 예전에 필요했던 '6.팀구별' 엑셀은 더 이상 만들 필요가 없습니다. 시스템에 등록된 직원 소속팀 기준으로 자동 분류됩니다.</em>
+                </p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">누락·중복 진단 패널과 부서·상담사·기간 필터 확인하기</strong>
+                <p>업로드 직후 나타나는 <strong>집계 진단 패널</strong>에서 날짜 형식 오류나 파일 간 중복 상담이 몇 건 제외되었는지(개인정보 없이 건수만 표시) 투명하게 확인할 수 있습니다. 위쪽 필터 막대에서 원하는 팀, 상담사, 조회 기간만 골라 집계를 좁혀 볼 수도 있습니다(일반 직원 계정은 본인 소속 부서 기준으로 조회되며, 관리자·팀장이 올린 분석 결과는 서버에 자동 저장되어 공유됩니다).</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="caution-box">
+            <strong>자주 막히는 곳 — 파일을 올렸는데 "유효한 데이터를 찾지 못했습니다" 또는 "필수 파일 누락" 오류가 떠요!</strong>
+            1) 엠히스에서 내려받은 파일이 한셀(<code class="inline-code">.cell</code>), 웹 페이지 형식, 또는 <code class="inline-code">.csv</code>로 되어 있으면 읽히지 않습니다. 엑셀에서 열어 <strong>다른 이름으로 저장 → Excel 통합 문서(*.xlsx)</strong>로 저장한 뒤 다시 올려 주세요.<br />
+            2) 파일 1개만 먼저 올리면 안 됩니다. 필수 4종(<code class="inline-code">개별상담</code>·<code class="inline-code">자원조정</code>·<code class="inline-code">일반상담</code>·<code class="inline-code">ISP수립</code>)을 <kbd>Ctrl</kbd> 키(또는 마우스 드래그)로 <strong>한꺼번에 다 같이 선택</strong>해서 올려야 서로 연결되어 분석됩니다.
+          </div>
+
+          <h3>10-2. 5개 분석 탭 활용법 (ISP 수립률과 풀브리핑 회의까지)</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — [ISP 수립률] 점검 및 [풀브리핑 회의] 탭 전환</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-16-case-analysis-isp-briefing.gif" alt="사례 분석 대시보드에서 네 번째 ISP 수립률 탭과 다섯 번째 풀브리핑 회의 탭을 차례로 눌러 회원별 월간 상담 목표 달성률과 코멘트 화면을 확인하는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              사례회의 전날 일일이 엑셀 숫자를 세지 않아도 <strong>[ISP 수립률]</strong>과 <strong>[풀브리핑 회의]</strong> 탭에서 재수립 기한과 월 상담 목표 미달 회원을 바로 짚어 줍니다.
+            </figcaption>
+          </figure>
+
+          <div class="manual-table-wrap">
+            <table class="manual-table">
+              <thead>
+                <tr>
+                  <th style="width:24%;">분석 탭 이름</th>
+                  <th>실무에서 확인하는 핵심 내용</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>① 상담사별 분석</strong></td>
+                  <td>상담사별 개별상담 + 자원조정 실적(내소·방문·전화·온라인·응급 등 유형별 건수)과 월별 추이 그래프를 비교합니다.</td>
+                </tr>
+                <tr>
+                  <td><strong>② 일반상담 분석</strong></td>
+                  <td>미등록 접수상담대장 기준의 일반상담 건수를 상담사·유형·응급 여부별로 따로 집계합니다(개별상담 실적과 섞이지 않음).</td>
+                </tr>
+                <tr>
+                  <td><strong>③ 회원/월별 분석</strong></td>
+                  <td>등록 회원 한 명 한 명이 몇 월에 몇 번 상담(대면·비대면)을 받았는지 월별 교차표로 확인합니다.</td>
+                </tr>
+                <tr>
+                  <td><strong>④ ISP 수립률</strong></td>
+                  <td>전체 등록 회원 중 ISP(개별서비스계획) 수립 비율, 미수립 회원, 재수립 주기가 다가오는 만료 예정 회원을 점검합니다.</td>
+                </tr>
+                <tr>
+                  <td><strong>⑤ 풀브리핑 회의</strong></td>
+                  <td>관리구분(집중 월 4회 / 유지 월 1회 / 일시 월 1회 등) 목표 대비 실제 상담 달성률을 신호등처럼 보여 주며, 회원마다 회의 코멘트를 직접 적어 저장할 수 있습니다. 시스템 계정이 없는 파견·퇴사 인력은 위쪽 <strong>직원 명단 설정</strong>에서 팀을 지정해 보정할 수 있습니다.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="verify-box">
+            <div class="verify-content">
+              <strong>✓ 이렇게 보이면 10장 성공입니다</strong>
+              <p>엠히스 엑셀 파일들을 한 번에 올려 5개 탭이 모두 열리고, ISP 미수립 회원과 풀브리핑 사례회의 대상을 화면에서 바로 점검할 수 있습니다.</p>
+            </div>
+            <label class="done-check-label">
+              <input type="checkbox" data-done-check="ch10" />
+              <span>10장 완료 체크</span>
+            </label>
+          </div>
+        </article>
+
+        <!-- ============================================================== -->
+        <!-- 11장. 온라인 설문관리와 캠페인 QR                                -->
+        <!-- ============================================================== -->
+        <article class="chapter-section" id="ch11">
+          <div class="chapter-head">
+            <div>
+              <span class="chapter-label">2부 직원용 실무 · 11장</span>
+              <h2 class="chapter-title">온라인 설문관리와 캠페인 QR</h2>
+              <p class="chapter-summary">학교·사업장·지역 행사마다 전용 온라인 마음건강 검진 링크(QR)를 만들어 배포하고, 들어온 응답의 척도별 자동 채점(우울·불안·불면·스트레스 등) 결과를 검토해 담당자를 배정하고 의뢰대장으로 바로 전환합니다.</p>
+            </div>
+            <span class="chapter-meta">메뉴 위치: 온라인 설문관리</span>
+          </div>
+
+          <div class="note-box">
+            <strong>시작 전 확인 — 왼쪽 메뉴에 [온라인 설문관리]가 안 보이나요?</strong>
+            이 메뉴는 관리자이거나, 4장 계정 관리에서 <strong>[온라인 설문]</strong> 권한 스위치가 <strong>허용됨(ON)</strong>으로 켜진 직원에게만 보입니다. 설문 담당 직원이라면 관리자에게 권한 스위치를 켜 달라고 요청하세요.
+          </div>
+
+          <h3>11-1. 학교·사업장·행사별 설문 캠페인과 전용 링크(QR) 만들기</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — [캠페인 관리]에서 새 행사 전용 설문 링크 만들기</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-17-survey-campaign-qr.gif" alt="온라인 설문 관리 상단 캠페인 관리 버튼을 눌러 푸른고등학교 마음건강 주간 캠페인 코드와 목적, 적용 척도를 선택하고 캠페인 생성 후 배포 주소를 확인하는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              캠페인별로 고유 코드가 붙은 주소가 만들어지므로, 나중에 응답이 들어왔을 때 어느 학교·어느 행사 참여자인지 자동으로 구분되어 집계됩니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">오른쪽 위 보라색 [캠페인 관리] 버튼 누르기</strong>
+                <p>온라인 설문 관리 화면 오른쪽 위의 <strong>[캠페인 관리]</strong>를 누르면 현재 운영 중인 캠페인 목록과 신규 등록 입력칸이 열립니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">캠페인 코드 · 기관/행사명 · 운영 목적 · 적용 척도 고르고 [캠페인 생성]</strong>
+                <p>영문·숫자 코드(예: <code class="inline-code">PUREUN-HIGH-26</code>), 기관/행사명(예: <code class="inline-code">푸른고등학교 마음건강 주간</code>), 운영 목적을 적고 실시할 선별검사 척도(PHQ-9 우울, GAD-7 불안, ISI-K 불면, BEPSI-K 스트레스 등)에 체크한 뒤 <strong>[캠페인 생성]</strong>을 누릅니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">3</span>
+              <div class="step-body">
+                <strong class="step-heading">생성된 배포 링크 복사해 문자·포스터 QR코드로 안내하기</strong>
+                <p>아래쪽 캠페인 목록에서 방금 만든 캠페인의 <strong>[링크 복사]</strong> 버튼을 누르면 해당 캠페인 코드가 포함된 전용 설문 웹 주소가 복사됩니다. 이 주소를 기관 안내 문자에 넣거나 QR코드로 변환해 행사 배너·리플릿에 인쇄하면 주민이 스마트폰으로 바로 검사에 참여할 수 있습니다.</p>
+              </div>
+            </li>
+          </ol>
+
+          <h3>11-2. 고위험·상담 요청 응답 검토, 담당자 배정, 의뢰대장 전환 등록</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — 척도 채점 확인 → 담당자 배정 → [의뢰대장 열기] 전환</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-18-survey-review-register.gif" alt="온라인 설문 관리에서 상담 요청 탭의 양○○ 고위험 신청자를 선택해 PHQ-9 채점 결과를 확인하고 담당자 이○○을 배정한 뒤 의뢰대장 열기로 신규 의뢰 창을 여는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              실수가 없도록 <strong>① 담당자 배정 → ② 배정받은 담당자(또는 관리자)가 [의뢰대장 열기] 클릭</strong>의 2단계 순서로 정식 의뢰대장에 넘어갑니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">빠른 필터([처리할 일] · [상담 요청] · [고위험])로 급한 신청자부터 고르기</strong>
+                <p>자동 동기화가 켜져 있으면 새 응답이 주기적으로 들어오며, 당장 가져오려면 오른쪽 위 초록색 <strong>[지금 동기화]</strong>를 누릅니다. 위쪽 요약 막대의 <strong>[상담 요청]</strong>, <strong>[담당자 검토 대기]</strong>, <strong>[내게 배정]</strong>, <strong>[고위험]</strong> 카드를 누르면 먼저 연락해야 할 대상자만 왼쪽 목록에 추려집니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">오른쪽 상세 화면에서 동의 여부와 척도별 자동 채점 점수 읽기</strong>
+                <p>신청자를 클릭하면 개인정보·민감정보 동의 확인 표시, 상담 신청 사유, 그리고 <strong>선별검사 도메인별 결과 요약</strong>(총점·심각도 단계·문항별 응답)과 공문 서식 리포트(A4 PDF) 상태가 한눈에 보입니다. 더 큰 창에서 보고 바로 배정하려면 오른쪽 위 <strong>[대형 화면 검토·배정]</strong>을 누르세요. <em>(자살 위험 척도 SBQ-R이 포함된 격리 보호 건은 임상 안전 게이트 안내에 따라 승인 절차를 거쳐 확인합니다.)</em></p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">3</span>
+              <div class="step-body">
+                <strong class="step-heading">[담당자 배정 필요]로 직원 지정 후 → 초록색 [의뢰대장 열기]로 등록 완료</strong>
+                <p>아직 담당자가 정해지지 않은 건은 노란색 <strong>[담당자 배정 필요]</strong> 버튼을 눌러 담당 직원과 검토 우선순위(일반 / 우선 검토 / 긴급 검토)를 지정합니다. 배정이 끝나면 버튼이 초록색 <strong>[의뢰대장 열기]</strong>로 바뀌며, 클릭하는 즉시 성명·지역·신청 사유·설문 출처(<code class="inline-code">온라인설문</code> 배지)가 채워진 의뢰 등록 창이 열립니다.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="verify-box">
+            <div class="verify-content">
+              <strong>✓ 이렇게 보이면 11장 성공입니다</strong>
+              <p>행사별 캠페인 설문 주소를 만들고, 새로 들어온 상담 요청 건의 척도 점수를 확인해 담당자를 배정한 뒤 의뢰대장으로 매끄럽게 전환할 수 있습니다.</p>
+            </div>
+            <label class="done-check-label">
+              <input type="checkbox" data-done-check="ch11" />
+              <span>11장 완료 체크</span>
+            </label>
+          </div>
+        </article>
+
+        <!-- ============================================================== -->
+        <!-- 12장. 통계·사례회의·실적 보고서                                  -->
+        <!-- ============================================================== -->
+        <article class="chapter-section" id="ch12">
+          <div class="chapter-head">
+            <div>
+              <span class="chapter-label">2부 직원용 실무 · 12장</span>
+              <h2 class="chapter-title">통계 / 보고서 뽑기</h2>
+              <p class="chapter-summary">의뢰 관리와 자살시도자 대장에 매일 쌓인 기록을 바탕으로 기간별·팀별·읍면동 지역별 통계를 자동 계산하고, 주간 사례회의 결과보고서와 월말·연말 실적 보고서를 인쇄용 양식으로 즉시 만들어 줍니다.</p>
+            </div>
+            <span class="chapter-meta">메뉴 위치: 통계/보고서</span>
+          </div>
+
+          <h3>12-1. 기간 지정 및 5개 통계 탭 · 지역별 집계표 조회하기</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — 일반 의뢰 · 자살시도자 · 자살 통계 · 팀별 분석 탭 전환</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-19-reports-tabs.gif" alt="통계 및 보고서 메뉴에서 일반 의뢰, 자살시도자, 자살 통계, 팀별 분석 탭을 차례로 눌러 차트와 월별 분기별 집계표를 확인하는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              오른쪽 위 달력에서 시작일과 종료일을 지정하면 차트와 집계표 숫자가 그 기간 기준으로 즉시 다시 계산됩니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">오른쪽 위 달력에서 조회 기간 맞추고 통계 탭 고르기</strong>
+                <p>
+                  기간을 고른 뒤 중간의 둥근 탭 막대에서 보고 싶은 영역을 누릅니다.<br />
+                  · <strong>[일반 의뢰]</strong>: 의뢰경로·담당팀·위험도(CRI)·진단명·조치결과 차트와 함께 관할 읍·면·동 <strong>지역×월별</strong>, <strong>지역×연령대별</strong> 표를 보여주며 각 표 오른쪽 버튼으로 엑셀 저장이 가능합니다.<br />
+                  · <strong>[자살시도자]</strong>: 선택한 통계 기준 연도의 1~12월 및 분기별 경찰·소방·성별·연령·동의율 통합 통계표를 보여줍니다.<br />
+                  · <strong>[자살 통계]</strong>: 자살 전용 항목(퇴원 연계·고위험군 등록률·65세 이상 의뢰 등) 지표를 집중 집계합니다.<br />
+                  · <strong>[분소 탭] / [팀별 분석]</strong>: 기관 설정에 분소 상위 부서가 있으면 분소 전용 탭이 함께 나타나며, <strong>[팀별 분석]</strong>을 누르면 옆 드롭다운에서 팀 하나만 골라 심층 통계를 볼 수 있습니다.
+                </p>
+              </div>
+            </li>
+          </ol>
+
+          <h3>12-2. 회의 전에 바로 뽑는 [사례회의 결과보고]와 [실적 보고서]</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — [사례회의 결과보고] 및 [실적 보고서] 자동 생성</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-20-reports-meeting-perf.gif" alt="통계 및 보고서 오른쪽 상단의 남색 사례회의 결과보고 버튼과 초록색 실적 보고서 버튼을 차례로 눌러 자동 생성된 보고서 양식을 확인하는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              매주·매월 한글 문서에 숫자를 손으로 옮겨 적을 필요 없이 버튼 하나로 결재·회의용 표가 완성됩니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">남색 [사례회의 결과보고] 버튼으로 주간·월간 사례회의 자료 뽑기</strong>
+                <p>화면 오른쪽 위 남색 <strong>[사례회의 결과보고]</strong>를 누르면 기준 기간 동안 접수·진행·종결된 사례와 구분별(회복·청년·아동청소년·자살 등) 집계가 공식 회의 문서 형태로 자동 작성됩니다. 기간을 조정한 뒤 창 안의 인쇄 버튼으로 바로 종이 출력이나 PDF 저장을 할 수 있습니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">초록색 [실적 보고서]와 흰색 [인쇄] 버튼 활용하기</strong>
+                <p>초록색 <strong>[실적 보고서]</strong>는 월별·연간 누적 상담 및 연계 실적을 보고용 표로 정리해 주며, 오른쪽 흰색 <strong>[인쇄]</strong> 버튼을 누르면 현재 보고 있는 통계 탭 전체가 A4 인쇄용 요약 레이아웃으로 깔끔하게 출력됩니다(관리자 계정에서는 전체 원자료 <strong>[엑셀 다운로드]</strong> 버튼도 함께 제공됩니다).</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="verify-box">
+            <div class="verify-content">
+              <strong>✓ 이렇게 보이면 12장 성공입니다</strong>
+              <p>원하는 기간의 지역별·팀별 통계를 엑셀로 내려받고, 사례회의 결과보고서와 실적 보고서를 자동 생성해 인쇄할 수 있습니다.</p>
+            </div>
+            <label class="done-check-label">
+              <input type="checkbox" data-done-check="ch12" />
+              <span>12장 완료 체크</span>
+            </label>
+          </div>
+        </article>
+
+        <!-- ============================================================== -->
+        <!-- 13장. 예산 관리 (현황·내역·품의 검수)                            -->
+        <!-- ============================================================== -->
+        <article class="chapter-section" id="ch13">
+          <div class="chapter-head">
+            <div>
+              <span class="chapter-label">2부 직원용 실무 · 13장</span>
+              <h2 class="chapter-title">예산 관리 (현황 · 내역 · 품의 검수)</h2>
+              <p class="chapter-summary">부서별·예산 과목별(항·목·세목) 총예산과 지출 잔액을 실시간으로 확인하고, 실무자가 적어 둔 수기 집행 내역과 회계 프로그램에서 뽑은 품의/결의 엑셀을 자동으로 대조해 누락이나 금액 차이를 잡아냅니다.</p>
+            </div>
+            <span class="chapter-meta">메뉴 위치: 예산 관리</span>
+          </div>
+
+          <h3>13-1. 예산 현황 트리 조회 · 수기 집행 입력 · 새해 과목 구조 복사</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — [전체 펼치기]로 과목별 잔액 확인 및 수기 내역 열기</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-21-budget-status-manual.gif" alt="예산 관리 예산 현황 탭에서 전체 펼치기를 눌러 증진팀 회복팀 자살예방센터 과목별 예산 잔액과 집행률을 확인하고 사무관리비 수기 내역 창을 여는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              위쪽 부서 버튼(<code class="inline-code">ALL</code>, <code class="inline-code">증진팀</code>, <code class="inline-code">회복팀</code> 등)을 누르면 우리 팀 예산만 따로 추려서 총예산·총지출·잔액·집행률을 보여 줍니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">연도 탭 확인 및 새해 첫날 [전년도 과목 구조 복사하기]</strong>
+                <p>왼쪽 위에서 연도(<code class="inline-code">2026년</code>, <code class="inline-code">2027년</code> 등)를 전환합니다. 해가 바뀌어 새 연도 탭에 아직 예산 과목이 비어 있을 때는 화면 가운데 검은색 <strong>[전년도 과목 구조 복사하기]</strong> 버튼만 누르면 부서·항·목·세목 트리 구조가 그대로 복사되고 금액만 0원부터 깔끔하게 새로 시작됩니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">[전체 펼치기]로 잔액 확인하고 과목별 수기 집행 내역 기록하기</strong>
+                <p>오른쪽 <strong>[전체 펼치기]</strong>를 누르면 하위 세목까지 모두 열립니다. 지출 품의를 올릴 때마다 해당 과목 줄의 수기 입력 아이콘을 눌러 날짜·작성자·금액·적요를 적어 두면 회계 결재가 완전히 끝나기 전에도 우리 팀 실제 가용 잔액을 정확히 파악할 수 있습니다. (과목 이름을 바꾸거나 새 과목을 추가할 때는 관리자·매니저·예산 담당 권한에서 <strong>계층 편집 모드</strong> 스위치를 켜고 수정한 뒤 <strong>[저장]</strong>을 누릅니다.)</p>
+              </div>
+            </li>
+          </ol>
+
+          <h3>13-2. 회계 엑셀 업로드 · 미분류 묶음 연결 · [품의 검수] 대조하기</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — 품의 엑셀 업로드 → [품의 내역] → [품의 검수] 불일치 확인</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-22-budget-upload-reconcile.gif" alt="예산 관리에서 푸른시 품의내역 엑셀 파일을 업로드한 뒤 품의 내역 탭을 확인하고 품의 검수 탭으로 이동해 수기 기록과 품의 간 누락 및 금액 차이 건을 확인하는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              회계 시스템(희망이음 등)에서 내려받은 엑셀을 올리면 <strong>[품의 검수]</strong> 탭에 빨간 숫자로 누락·불일치 건수가 바로 표시됩니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">회계 품의/결의 엑셀 업로드 및 미분류 내역 묶음 지정하기</strong>
+                <p>상단 업로드 버튼으로 회계 엑셀 파일을 올리면 두 번째 탭인 <strong>[품의 내역]</strong>(기관 설정이 결의서 기준이면 <strong>[결의 내역]</strong>)에 전체 집행 건이 들어옵니다. 만약 결의서 과목명이 우리 센터 예산 과목명과 달라 <em>미분류 지출</em> 안내 패널이 뜨면, 같은 적요끼리 묶인 <strong>묶음 연결</strong>에서 어느 부서·어느 예산 과목인지 한 번만 지정해 주면 다음 업로드부터는 같은 규칙으로 자동 분류됩니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">세 번째 탭 [품의 검수]에서 누락 품의와 금액 차이 한 번에 맞추기</strong>
+                <p>품의서 기준 운영 시 나타나는 <strong>[품의 검수]</strong> 탭을 누르면 ① 회계 품의는 올라갔는데 팀 수기 장부에 빠진 건, ② 수기 장부 금액과 실제 품의 금액이 다른 건을 자동으로 찾아 보여 줍니다. 원클릭 반영 버튼으로 빠진 품의를 수기 내역에 바로 채워 넣을 수 있어 월말 정산 시간이 크게 줄어듭니다.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="note-box">
+            <strong>자주 막히는 곳 — 예산 금액 수정이나 엑셀 업로드 버튼이 안 보여요!</strong>
+            일반 직원 계정은 실수로 예산 총액을 건드리지 않도록 기본적으로 <strong>조회 전용</strong>으로 열립니다. 예산을 관리하는 실무자라면 관리자에게 4장 계정 수정 창에서 <strong>[예산 담당]</strong> 권한 체크(또는 매니저 역할)를 켜 달라고 요청하세요.
+          </div>
+
+          <div class="verify-box">
+            <div class="verify-content">
+              <strong>✓ 이렇게 보이면 13장 성공입니다</strong>
+              <p>우리 팀 과목별 예산 잔액과 집행률을 조회하고, 회계 엑셀을 올려 수기 내역과 어긋나는 건을 품의 검수 탭에서 바로 찾아 맞출 수 있습니다.</p>
+            </div>
+            <label class="done-check-label">
+              <input type="checkbox" data-done-check="ch13" />
+              <span>13장 완료 체크</span>
+            </label>
+          </div>
+        </article>
+
+        <!-- ============================================================== -->
+        <!-- 14장. 자산 관리와 QR 라벨 재물조사                               -->
+        <!-- ============================================================== -->
+        <article class="chapter-section" id="ch14">
+          <div class="chapter-head">
+            <div>
+              <span class="chapter-label">2부 직원용 실무 · 14장</span>
+              <h2 class="chapter-title">자산 관리와 QR 라벨 재물조사</h2>
+              <p class="chapter-summary">센터 노트북·복합기·책상 등 비품을 등록하고 사무실 평면도(2D·3D) 자리에 배치한 뒤, 라벨지에 QR 스티커를 인쇄해 붙여 두면 연말 재물조사 때 스마트폰 카메라로 찍기만 해도 실사가 끝납니다.</p>
+            </div>
+            <span class="chapter-meta">메뉴 위치: 자산 관리</span>
+          </div>
+
+          <h3>14-1. 비품 등록과 관리책임자 일괄 지정 · 사무실 도면 배치</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — [+ 비품 등록] 후 [사무실 배치] 도면 확인</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-23-assets-register-map.gif" alt="자산 관리 비품 목록 탭에서 비품 등록 버튼을 눌러 상담실 공기청정기와 취득가 관리책임자 이○○을 등록한 뒤 사무실 배치 탭으로 이동해 자리별 비품 도면을 확인하는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              처음 시작할 때는 <strong>[사무실·분류]</strong> 탭에서 우리 센터 방 이름(예: 1층 통합사무실, 상담실)과 분류(전산장비, 사무가구 등)를 먼저 만들어 두면 등록할 때 고르기 편합니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">[비품 목록] 탭에서 [+ 비품 등록]으로 등록 및 관리책임자 일괄 지정</strong>
+                <p>오른쪽 위 주황색 <strong>[+ 비품 등록]</strong>을 눌러 품명·수량·분류·사무실·취득일·취득가·관리책임자(정/부)를 입력합니다. 같은 의자 10개를 한 번에 샀다면 수량에 <code class="inline-code">10</code>을 넣으면 자산번호가 연번으로 자동 부여됩니다. 담당자가 바뀔 때는 목록 왼쪽 체크박스로 여러 비품을 고른 뒤 주황색 바에서 <strong>관리책임자(정·부) [한꺼번에 넣기]</strong>를 누르면 한 번에 변경됩니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">[사무실 배치] 탭에서 평면도·3D 보기로 비품 위치 찾기</strong>
+                <p>두 번째 탭 <strong>[사무실 배치]</strong>에서는 실제 사무실 책상·회의 테이블·보관함 배치를 위에서 본 도면과 입체(3D) 화면으로 볼 수 있습니다. 비품 찾기 검색창에 품명을 치면 어느 방 몇 번 책상에 놓여 있는지 바로 표시해 줍니다.</p>
+              </div>
+            </li>
+          </ol>
+
+          <h3>14-2. QR 라벨 스티커 인쇄와 스마트폰 스캔 재물조사</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — [QR 라벨] 스티커 미리보기 및 [재물조사] 실사 시작</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-24-assets-qr-inventory.gif" alt="자산 관리 QR 라벨 탭에서 비품별 QR코드 스티커 인쇄 미리보기를 확인하고 재물조사 탭으로 이동해 실사 계획을 확인하는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              일반 프린터에 시중 A4 라벨지(폼텍 등)를 넣고 인쇄해 비품 옆면에 붙여 두면, 스마트폰 기본 카메라로 비추기만 해도 해당 비품 점검 화면이 열립니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">[QR 라벨] 탭에서 라벨 용지 규격 고르고 인쇄하기</strong>
+                <p>세 번째 탭 <strong>[QR 라벨]</strong>에서는 개별 <strong>비품 라벨</strong>(기관명·비품번호·관리책임자 정/부·취득일·QR코드 표 형태 지원)뿐만 아니라 책상이나 캐비닛 전체를 찍어 확인하는 <strong>보관함·자리 라벨</strong>도 뽑을 수 있습니다. 프린터마다 여백이 조금씩 다를 때는 가로·세로 위치 미세조정(mm) 숫자로 칸을 정확히 맞출 수 있습니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">[재물조사] 탭에서 조사를 시작하고 스마트폰으로 QR 찍어 점검하기</strong>
+                <p>네 번째 탭 <strong>[재물조사]</strong>에서 조사 이름(예: <code class="inline-code">2026년 12월 재물조사</code>)을 확인하고 조사를 시작한 뒤, 센터 내부 와이파이(Wi-Fi)에 연결된 스마트폰 카메라로 비품의 QR 스티커를 찍습니다. 화면에서 <em>정상 있음 / 위치 바뀜 / 수리 필요 / 파손</em> 등을 눌러 제출하면 재물조사 진행률이 실시간으로 채워지고 결과 보고서까지 바로 인쇄할 수 있습니다.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="caution-box">
+            <strong>자주 막히는 곳 — 스마트폰으로 QR 스티커를 찍었는데 페이지가 안 열려요!</strong>
+            1) 스마트폰이 이동통신 데이터(LTE/5G)로 되어 있으면 사무실 내부 서버에 닿지 않습니다. 스마트폰을 <strong>센터 사무실과 같은 내부 와이파이(Wi-Fi)</strong>에 먼저 연결해 주세요.<br />
+            2) <strong>[QR 라벨]</strong> 탭에서 인쇄하기 전, '접속 기본 주소' 칸이 <code class="inline-code">http://localhost:3000</code>으로 되어 있으면 본부 PC 자기 자신만 뜻하므로 휴대폰에서는 안 열립니다. 반드시 옆자리 직원들이 접속하는 <strong>내부 IP 주소(예: <code class="inline-code">http://192.168.0.25:3000</code>)</strong>가 적혀 있는지 확인한 뒤 라벨을 인쇄하세요!
+          </div>
+
+          <div class="manual-table-wrap">
+            <table class="manual-table">
+              <thead>
+                <tr>
+                  <th style="width:24%;">나머지 자산 관리 탭</th>
+                  <th>언제 쓰나요?</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>⑤ PC·소프트웨어</strong></td>
+                  <td>센터 각 업무용 PC마다 어떤 프로그램(한글·오피스·백신 등)이 깔려 있는지와 정품 라이선스 수량·만료일을 짝지어 관리합니다.</td>
+                </tr>
+                <tr>
+                  <td><strong>⑥ 사무실·분류</strong></td>
+                  <td>우리 센터의 방 목록(통합사무실·상담실·프로그램실·창고)과 비품 분류 체계를 추가하거나 이름을 다듬습니다.</td>
+                </tr>
+                <tr>
+                  <td><strong>⑦ 엑셀 · ⑧ 현황 · ⑨ 변경 기록</strong></td>
+                  <td>기존 비품 대장 엑셀을 한꺼번에 가져오거나 내려받고(<strong>엑셀</strong>), 전체 비품 수량·취득가 통계를 보며(<strong>현황</strong>), 누가 언제 비품 위치나 상태를 고쳤는지 이력을 확인합니다(<strong>변경 기록</strong>, 관리자 전용).</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="verify-box">
+            <div class="verify-content">
+              <strong>✓ 이렇게 보이면 14장 성공입니다</strong>
+              <p>새 비품을 등록해 사무실 도면 위치를 확인하고, 내부 IP가 담긴 QR 라벨을 미리보기로 띄워 재물조사를 시작할 수 있습니다.</p>
+            </div>
+            <label class="done-check-label">
+              <input type="checkbox" data-done-check="ch14" />
+              <span>14장 완료 체크</span>
+            </label>
+          </div>
+        </article>
+
+        <!-- ============================================================== -->
+        <!-- 15장. 엠히스 보조도구 (MSE 보조도구 · 가계도 보조도구)           -->
+        <!-- ============================================================== -->
+        <article class="chapter-section" id="ch15">
+          <div class="chapter-head">
+            <div>
+              <span class="chapter-label">2부 직원용 실무 · 15장</span>
+              <h2 class="chapter-title">엠히스 보조도구 (MSE · 가계도)</h2>
+              <p class="chapter-summary">상담이 끝난 뒤 엠히스(MHIS) 기록 작성 시간을 절반 이하로 줄여 주는 실무 밀착 도구 2가지입니다. 왼쪽 메뉴 아래쪽 '엠히스 보조도구' 구역에서 별도 설치 없이 클릭 한 번으로 바로 열립니다.</p>
+            </div>
+            <span class="chapter-meta">메뉴 위치: 엠히스 보조도구</span>
+          </div>
+
+          <h3>15-1. [MSE 보조도구] — 관찰 항목 클릭만으로 정신상태검사 문장 완성</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — MSE 관찰 버튼 선택 및 완성된 임상 문장 복사</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-25-mse-assistant.gif" alt="왼쪽 메뉴 하단 MSE 보조도구를 클릭해 외양 태도 기분 관찰 항목 버튼을 선택하고 오른쪽 결과창에 자동 생성된 정신상태검사 기록 문장을 복사하는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              어려운 임상 용어를 매번 떠올려 타이핑할 필요 없이 관찰한 상태 버튼만 차례로 고르면 자연스러운 한국어 MSE 기록 문장이 오른쪽에 실시간으로 조립됩니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">왼쪽 메뉴 아래쪽 [MSE 보조도구] 열고 섹션별 관찰 버튼 누르기</strong>
+                <p>왼쪽 목차(외양·태도·행동·언어·기분/정동·지각·사고과정·사고내용·인지·병식 등) 순서대로 상담 중 관찰한 상태 버튼을 클릭합니다. 이상 소견 버튼을 고르면 세부 항목을 더 적을 수 있는 보조 입력칸이 아래로 자연스럽게 펼쳐집니다. 글자가 작게 느껴지면 오른쪽 위 <strong>[가＋]</strong> 버튼으로 글자 크기를 키울 수 있습니다.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">오른쪽 작성 결과 창에서 문장 다듬고 [복사]해서 붙여넣기</strong>
+                <p>빠뜨린 필수 평가 영역이 있으면 오른쪽 결과 창에서 빨간색 안내로 짚어 주어 기록 누락을 막아 줍니다. 완성된 문장을 눈으로 확인한 뒤 <strong>[복사]</strong> 버튼을 누르고 엠히스나 의뢰대장 상담 노트에 <kbd>Ctrl</kbd> + <kbd>V</kbd>로 바로 붙여넣으세요.</p>
+              </div>
+            </li>
+          </ol>
+
+          <h3>15-2. [가계도 보조도구] — 가족관계를 글로 적으면 자동으로 그려지는 가계도</h3>
+
+          <figure class="media-frame">
+            <div class="media-chrome">
+              <div class="media-chrome-left">
+                <span class="media-dots"><span></span><span></span><span></span></span>
+                <span>실제 화면 따라 하기 — '글로 쓰는 가계도'에 문장 입력 후 가계도 [PNG 저장]</span>
+              </div>
+              <span class="media-badge is-gif">움직이는 GIF</span>
+            </div>
+            <img src="./assets/gif-26-genogram-assistant.gif" alt="가계도 보조도구에서 대상자와 부모 남동생의 나이 사망 동거 친밀 소원 관계를 문장으로 입력해 오른쪽에 자동 완성된 가계도를 확인하고 사례번호 입력 후 PNG 저장 버튼을 가리키는 움직이는 안내 화면" loading="lazy" />
+            <figcaption class="media-caption">
+              파워포인트나 그림판으로 네모·동그라미·이혼선·동거 점선을 일일이 그릴 필요 없이, 상담 메모하듯 한글 문장으로 적으면 표준 가계도 기호와 정서 관계선이 즉시 그려집니다.
+            </figcaption>
+          </figure>
+
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <strong class="step-heading">왼쪽 입력창에 실명 대신 '호칭'으로 가족관계 적기</strong>
+                <p>
+                  처음 열면 들어 있는 예시 글을 <strong>[지우기]</strong>로 비운 뒤(또는 <strong>[문장 예시]</strong> · <strong>[한 줄 예시]</strong>를 참고해) 자연스러운 문장이나 줄 단위 메모로 적습니다.<br />
+                  · 문장 예시: <code class="inline-code">대상자는 34세 여성으로 우울이 있고 어머니와 함께 산다. 아버지(63)는 2021년 사망했고 어머니(60)와는 친밀하다. 남동생(31)과는 소원하다.</code><br />
+                  · 한 줄 예시: <code class="inline-code">IP 여 34 우울, 부(故, 2021), 모 60 동거, 남동생 31, 관계: 대상자-모 친밀</code><br />
+                  애매한 표현이 있으면 입력창 바로 아래 <strong>확인할 것</strong> 상자에서 되물어 주며, 버튼을 클릭해 바로 보완할 수 있습니다.
+                </p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <strong class="step-heading">사례번호만 적고 초록색 [PNG 저장]으로 이미지 내려받아 첨부하기</strong>
+                <p>오른쪽 미리보기에서 기호 위치가 겹치면 마우스로 인물을 좌우로 끌어 간격을 다듬을 수 있습니다. 조부모 정보가 필요 없는 사례는 위쪽 <code class="inline-code">미확인 조부모 표시</code> 체크를 끄면 2세대 중심으로 깔끔해집니다. 위쪽 <strong>사례번호</strong> 칸에 이름 대신 의뢰번호(예: <code class="inline-code">JY-26-001</code>)를 적고 <strong>[PNG 저장]</strong>을 누르면 깨끗한 이미지 파일이 내려받아져 엠히스나 의뢰대장에 바로 첨부할 수 있습니다.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="caution-box">
+            <strong>개인정보 보호 및 작업 저장 주의!</strong>
+            1) <strong>가계도 입력창에는 실명 대신 호칭(<code class="inline-code">대상자</code>, <code class="inline-code">어머니</code>, <code class="inline-code">큰오빠</code> 등)만 적으세요</strong>: 가계도 보조도구는 보안을 위해 입력 내용을 외부 서버는 물론 브라우저에도 전혀 저장하지 않습니다(오른쪽 위 <code class="inline-code">외부 전송 차단 · 저장 안 함</code> 표시).<br />
+            2) 브라우저 창을 완전히 새로고침(<kbd>F5</kbd>)하거나 로그아웃하면 작성 중이던 가계도 문장이 초기화됩니다. 나중에 수정할 일이 있다면 닫기 전에 도구 상단의 <strong>[입력문 저장]</strong> 버튼으로 텍스트(<code class="inline-code">.txt</code>)를 내려받아 보안 폴더에 보관하고 다음에 <strong>[불러오기]</strong>로 이어서 작업하세요(단, 왼쪽 메뉴에서 의뢰 관리와 보조도구를 잠시 오가는 동안에는 내용이 그대로 유지됩니다).
+          </div>
+
+          <div class="verify-box">
+            <div class="verify-content">
+              <strong>✓ 이렇게 보이면 2부 직원용 실무 안내(7~15장) 전 과정 완료입니다!</strong>
+              <p>홈 수신함 확인부터 일반 의뢰·자살시도자 대장 관리, 사례 분석 5개 탭, 온라인 설문 QR, 통계/보고서, 예산·자산 관리, 그리고 MSE·가계도 보조도구까지 센터의 모든 일상 실무 기능을 익히셨습니다.</p>
+            </div>
+            <label class="done-check-label">
+              <input type="checkbox" data-done-check="ch15" />
+              <span>15장 완료 체크</span>
+            </label>
+          </div>
+        </article>
+
+        <!-- 하단 다음 부 안내 -->
+        <footer class="next-parts-footer">
+          <div>
+            <strong style="display:block;font-size:1rem;margin-bottom:4px;">다음 편 예고 — 3부 관리자용 운영 안내 (16~22장)</strong>
+            <span style="font-size:0.88rem;color:var(--ink-secondary);">퇴사자 계정 비활성화·활동 로그, 홈페이지 API·공문 메일 연동, 데이터 암호화(관리자 선택 적용), 시스템 수동 업데이트, 외장하드 자동 백업까지 이어서 수록됩니다. · <strong>기준 버전 v3.4.10 · 최종 수정일 2026-12-19</strong></span>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a href="#part2" style="font-size:0.84rem;font-weight:800;padding:9px 14px;border-radius:8px;background:var(--signal-ok-soft);border:1px solid var(--signal-ok-border);color:var(--signal-ok);">2부 처음으로 ↑</a>
+            <a href="#manualMainTitle" style="font-size:0.84rem;font-weight:800;padding:9px 14px;border-radius:8px;background:var(--bg-subtle);border:1px solid var(--border-line);color:var(--ink-primary);">맨 위로 올라가기 ↑</a>
+          </div>
+        </footer>
+
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      // 1. 모바일 목차 열기/닫기
+      var menuBtn = document.getElementById('mobileMenuBtn');
+      var sidebar = document.getElementById('tocSidebar');
+      if (menuBtn && sidebar) {
+        menuBtn.addEventListener('click', function () {
+          var open = sidebar.classList.toggle('is-open');
+          menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          menuBtn.textContent = open ? '목차 닫기' : '목차 열기';
+        });
+        sidebar.addEventListener('click', function (e) {
+          if (e.target && e.target.closest && e.target.closest('.toc-link')) {
+            sidebar.classList.remove('is-open');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            menuBtn.textContent = '목차 열기';
+          }
+        });
+      }
+
+      // 2. 1장 설치 환경 탭 전환 (Windows PC / Synology NAS)
+      var tabPc = document.getElementById('tabBtnPc');
+      var tabNas = document.getElementById('tabBtnNas');
+      var panelPc = document.getElementById('panelPc');
+      var panelNas = document.getElementById('panelNas');
+      function selectEnv(mode) {
+        var isPc = mode === 'pc';
+        if (!tabPc || !tabNas || !panelPc || !panelNas) return;
+        tabPc.setAttribute('aria-selected', isPc ? 'true' : 'false');
+        tabNas.setAttribute('aria-selected', isPc ? 'false' : 'true');
+        panelPc.hidden = !isPc;
+        panelNas.hidden = isPc;
+      }
+      if (tabPc && tabNas) {
+        tabPc.addEventListener('click', function () { selectEnv('pc'); });
+        tabNas.addEventListener('click', function () { selectEnv('nas'); });
+      }
+
+      // 3. 명령어 복사 버튼
+      var copyBtns = document.querySelectorAll('[data-copy]');
+      copyBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var text = btn.getAttribute('data-copy') || '';
+          var done = function () {
+            var prev = btn.textContent;
+            btn.textContent = '복사됨 ✓';
+            setTimeout(function () { btn.textContent = prev; }, 1600);
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done).catch(function () {
+              fallbackCopy(text, done);
+            });
+          } else {
+            fallbackCopy(text, done);
+          }
+        });
+      });
+      function fallbackCopy(text, cb) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); cb(); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+
+      // 4. 장별 완료 체크 진도율 (localStorage 저장)
+      var STORAGE_KEY = 'mh_manual_part1_done_v1';
+      var doneMap = {};
+      try {
+        doneMap = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}') || {};
+      } catch (e) { doneMap = {}; }
+
+      var checks = document.querySelectorAll('[data-done-check]');
+      var countText = document.getElementById('progressCountText');
+      var barFill = document.getElementById('progressBarFill');
+
+      function syncProgress() {
+        var total = checks.length || 6;
+        var doneCount = 0;
+        checks.forEach(function (chk) {
+          var id = chk.getAttribute('data-done-check');
+          var isDone = Boolean(doneMap[id]);
+          chk.checked = isDone;
+          if (isDone) doneCount++;
+          var tocLink = document.querySelector('[data-toc-target="' + id + '"]');
+          var badge = document.querySelector('[data-toc-badge="' + id + '"]');
+          if (tocLink) tocLink.classList.toggle('is-done', isDone);
+          if (badge) badge.textContent = isDone ? '✓' : id.replace('ch', '');
+        });
+        if (countText) countText.textContent = doneCount + ' / ' + total + ' 완료';
+        if (barFill) barFill.style.width = Math.round((doneCount / total) * 100) + '%';
+      }
+
+      checks.forEach(function (chk) {
+        chk.addEventListener('change', function () {
+          var id = chk.getAttribute('data-done-check');
+          doneMap[id] = chk.checked;
+          try { localStorage.setItem(STORAGE_KEY, JSON.stringify(doneMap)); } catch (e) {}
+          syncProgress();
+        });
+      });
+      syncProgress();
+
+      // 5. 스크롤 위치에 따른 왼쪽 목차 자동 하이라이트
+      var chapters = Array.prototype.slice.call(document.querySelectorAll('.chapter-section, #part2'));
+      var tocLinks = Array.prototype.slice.call(document.querySelectorAll('.toc-link[data-toc-target]'));
+      if ('IntersectionObserver' in window && chapters.length > 0) {
+        var obs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var id = entry.target.id === 'part2' ? 'ch7' : entry.target.id;
+              tocLinks.forEach(function (link) {
+                link.classList.toggle('is-active', link.getAttribute('data-toc-target') === id);
+              });
+            }
+          });
+        }, { rootMargin: '-18% 0px -68% 0px', threshold: 0 });
+        chapters.forEach(function (ch) { obs.observe(ch); });
+      }
+
+      // 6. 왼쪽 목차 장·기능 빠른 검색 필터
+      var searchInput = document.getElementById('tocSearchInput');
+      if (searchInput) {
+        searchInput.addEventListener('input', function () {
+          var q = (searchInput.value || '').trim().toLowerCase();
+          tocLinks.forEach(function (link) {
+            var text = (link.textContent || '').toLowerCase();
+            var kw = (link.getAttribute('data-toc-keywords') || '').toLowerCase();
+            var li = link.parentElement;
+            if (!li) return;
+            li.style.display = (!q || text.indexOf(q) !== -1 || kw.indexOf(q) !== -1) ? '' : 'none';
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
